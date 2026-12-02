@@ -57,7 +57,8 @@ def collect(site_data, stamp, client, version, catalog, selected=None, cache_roo
         print(f'卡包 {position}/{len(summaries)}：{name}', flush=True)
         cache_path = cache / f'{version}-{pack_id}-7.json'
         saved = client.read(cache_path) if cache_path.exists() else None
-        if saved and time.time()-saved.get('createdAt', 0) < 6*3600:
+        cached = saved and time.time()-saved.get('createdAt', 0) < 6*3600
+        if cached:
             searches, fetched = saved['search'], saved['details']
         else:
             searches = client.query({**base, 'initialPackId': pack_id}, '/wzwxq/lineups/search')
@@ -72,15 +73,23 @@ def collect(site_data, stamp, client, version, catalog, selected=None, cache_roo
                 raise ValueError('阵容场次超过卡包样本，疑似重叠，停止加权：'+name)
             searches['lineups'] = search_rows
             fetched = []
-            for row in search_rows:
+        if not cached or not saved.get('complete', True):
+            done = {d.get('requestedLineupKey', d['lineupKey']) for d in fetched}
+            skipped = list(saved.get('skipped', [])) if cached else []
+            for row in searches['lineups']:
+                if row['lineupKey'] in done or row['lineupKey'] in skipped:
+                    continue
                 try:
                     detail = client.query({**base, 'initialPackId': pack_id, 'lineupKey': row['lineupKey'],
                                            'detailSections': ['ordinary', 'auctions', 'equipment']}, '/wzwxq/lineups/detail')
                 except client.NoSamples:
+                    skipped.append(row['lineupKey'])
+                    client.write(cache_path, dict(createdAt=time.time(), search=searches, details=fetched, skipped=skipped, complete=False))
                     continue
                 detail['requestedLineupKey'] = row['lineupKey']
                 fetched.append(detail)
-            client.write(cache_path, dict(createdAt=time.time(), search=searches, details=fetched))
+                client.write(cache_path, dict(createdAt=time.time(), search=searches, details=fetched, skipped=skipped, complete=False))
+            client.write(cache_path, dict(createdAt=time.time(), search=searches, details=fetched, skipped=skipped, complete=True))
         seen, kept, removed = set(), [], []
         for detail in fetched:
             resolved = detail['lineupKey']
@@ -141,7 +150,9 @@ def collect(site_data, stamp, client, version, catalog, selected=None, cache_roo
         packs.append(pack)
         candidates = []
         for detail in sorted(kept, key=lambda d: d.get('count', 0), reverse=True):
-            row = copy.deepcopy(detail)
+            public_fields = ('lineupKey', 'heroes', 'count', 'appearanceRate', 'avgPlacement',
+                             'firstRate', 'top3Rate', 'variants', 'heroEquipment', 'recommendedUnits')
+            row = {field: copy.deepcopy(detail[field]) for field in public_fields if field in detail}
             row['lookupKey'] = row['lineupKey']
             row['_snapshot'] = dict(status='current', query={**base, 'initialPackId': pack_id}, fetchedAt=stamp)
             for field in ('variants', 'heroEquipment', 'recommendedUnits'):
@@ -175,16 +186,16 @@ def refresh(site, client, version=None, selected=None):
     """Only publish after all selected packs and pages are fully rendered."""
     site = site.resolve()
     version = version or client.latest_version()
-    catalog = client.read(Path(__file__).with_name('datawxq_pack_catalog.json'))
+    catalog = getattr(client.session(), 'catalog', None) or client.read(Path(__file__).with_name('datawxq_pack_catalog.json'))
     stamp = client.datetime.now(client.timezone.utc).isoformat()
     with client.tempfile.TemporaryDirectory(prefix='observed-refresh-', dir=site.parent) as temporary:
         stage = Path(temporary)/'site'
         client.shutil.copytree(site/'data', stage/'data')
         data, details, mapping, audit = collect(stage/'data', stamp, client, version, catalog, selected,
                                                cache_root=site/'.refresh-state'/'packs')
-        for name, value in [('data.json', data), ('datawxq_master_details.json', details),
-                            ('pack_lineup_matches.json', mapping), ('auction_audit.json', audit)]:
+        for name, value in [('data.json', data), ('pack_lineup_matches.json', mapping), ('auction_audit.json', audit)]:
             client.write(stage/'data'/name, value)
+        (stage/'data/datawxq_master_details.json').write_text(json.dumps(details, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         for index, row in enumerate(details['details'], 1):
             client.write(stage/'data/lineups'/f'{index}.json', dict(detail=row, meta=details['meta']))
         import fetch_datawxq_details as reports

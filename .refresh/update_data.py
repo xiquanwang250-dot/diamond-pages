@@ -48,22 +48,35 @@ class UpdateClient:
         if self.last_request is not None:
             time.sleep(max(0, interval - (time.monotonic() - self.last_request)))
         self.last_request = time.monotonic()
-        if signed:
-            stamp = str(int(time.time() * 1000))
-            nonce = secrets.token_hex(8)
-            signature = hashlib.md5((stamp + nonce + self.device_id + 'koTefnFEdaYDuLFmXyzt').encode()).hexdigest()
-            kwargs['headers'] = {**kwargs.get('headers', {}), 't': stamp, 'nonce': nonce,
-                                 'did': self.device_id, 'signature': signature}
-        try:
-            response = self.http.request(method, url, **kwargs)
-        except requests.RequestException as error:
-            self.failure(url, type(error).__name__)
-            raise
+        for attempt in range(2):
+            if signed:
+                stamp = str(int(time.time() * 1000))
+                nonce = secrets.token_hex(8)
+                signature = hashlib.md5((stamp + nonce + self.device_id + 'koTefnFEdaYDuLFmXyzt').encode()).hexdigest()
+                kwargs['headers'] = {**kwargs.get('headers', {}), 't': stamp, 'nonce': nonce,
+                                     'did': self.device_id, 'signature': signature}
+            self.last_request = time.monotonic()
+            try:
+                response = self.http.request(method, url, **kwargs)
+            except requests.RequestException as error:
+                self.failure(url, type(error).__name__)
+                if attempt == 0:
+                    print('临时连接失败，等待30秒后仅重试一次。', flush=True)
+                    time.sleep(30)
+                    continue
+                raise
+            if response.status_code in (500, 502, 503, 504):
+                self.failure(url, f'来源返回 HTTP {response.status_code}')
+                if attempt == 0:
+                    print('临时网关错误，等待30秒后仅重试一次。', flush=True)
+                    time.sleep(30)
+                    continue
+            break
         if response.status_code in (401, 403, 429):
             wait = response.headers.get('Retry-After')
             message = f'来源返回 HTTP {response.status_code}' + (f'，Retry-After={wait}' if wait else '')
             self.failure(url, message, restricted=True)
-        if response.status_code >= 500:
+        if response.status_code >= 500 and response.status_code not in (500, 502, 503, 504):
             self.failure(url, f'来源返回 HTTP {response.status_code}')
         response.raise_for_status()
         # Never cache business errors returned with HTTP 200.
@@ -144,6 +157,9 @@ def latest_version():
             r = s.get(DATAWXQ + '/assets/' + shared.group(1), timeout=35)
             choices = re.search(r'\[\s*\{\s*value\s*:\s*"(v\d{6}[a-z]*)"\s*,\s*label\s*:\s*"[^"]+"', r.text)
     if not choices:raise ValueError('无法读取上游当前版本，不使用旧版本冒充更新。')
+    packs = re.findall(r'\{id:(\d+),name:"([^"]+)",category:"([^"]+)",cardName:', r.text)
+    if packs:
+        s.catalog = dict(source=DATAWXQ, packs=[dict(id=i, name=n, category=c) for i,n,c in packs])
     return choices.group(1)
 
 def fetch_packs(stamp):
@@ -327,6 +343,10 @@ def refresh_legacy(site):
         return result
 
 def refresh(site, version=None):
+    global _CLIENT
+    if _CLIENT is not None:
+        _CLIENT.http.close()
+    _CLIENT = None
     import sys
     from observed_auctions import refresh as observed_refresh
     return observed_refresh(site, sys.modules[__name__], version)

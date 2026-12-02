@@ -14,6 +14,12 @@
       notice.textContent = data.meta?.constraints === 3
         ? '七天实际拍卖统计；登顶率和前三率为观测值，亚军、季军按三项约束估计。'
         : '当前仍为旧快照，新方案将在七天拍卖数据完整更新后生效。';
+      if (data.meta?.constraints === 3) {
+        const note = document.querySelector('.results>.note');
+        if (note) note.textContent = '使用实际登顶率、前三率、平均名次和样本数。未购买记录按场次加权；缺少可靠或可区分的未购买记录时停止出价。只能筛除疑似退出的整组统计，无法识别其中每一场的退出原因。历史分组差异不代表购买后的因果提升。';
+        document.getElementById('days').value = '7';
+        document.getElementById('days').disabled = true;
+      }
     } catch { notice.textContent = '暂时无法确认数据快照版本。'; }
   };
   const stage = field.querySelector('select');
