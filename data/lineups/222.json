@@ -1,0 +1,125 @@
+{
+  "detail": {
+    "lineupKey": "1|1961",
+    "heroes": [
+      {
+        "name": "百里守约",
+        "id": "1961"
+      }
+    ],
+    "count": 9,
+    "appearanceRate": 0.0244,
+    "avgPlacement": 4.7778,
+    "firstRate": 0.0,
+    "top3Rate": 0.2222,
+    "variants": [],
+    "heroEquipment": [
+      {
+        "avgLevel": 115.2222,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.7778,
+        "count": 9,
+        "heroId": "1961",
+        "averageItemCount": 0.4444,
+        "top3Rate": 0.2222,
+        "mvpRate": 0.1111,
+        "builds": [],
+        "awakenedRate": 0.2222,
+        "heroName": "百里守约",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643103",
+            "itemName": "无尽巨剑",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.1111,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.1111,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643705",
+            "itemName": "魔律之刃",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.1111,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810075",
+            "itemName": "砂之守卫",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.1111,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 115.2222,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 9,
+        "heroId": "1961",
+        "awakenedRate": 0.2222,
+        "recommendationType": "none",
+        "itemNames": []
+      }
+    ],
+    "lookupKey": "1|1961",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "105"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

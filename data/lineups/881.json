@@ -1,0 +1,598 @@
+{
+  "detail": {
+    "lineupKey": "6|1161|1481|1501|1671|1861|5021",
+    "heroes": [
+      {
+        "name": "阿轲",
+        "id": "1161"
+      },
+      {
+        "name": "姜子牙",
+        "id": "1481"
+      },
+      {
+        "name": "韩信",
+        "id": "1501"
+      },
+      {
+        "name": "孙悟空",
+        "id": "1671"
+      },
+      {
+        "name": "太乙真人",
+        "id": "1861"
+      },
+      {
+        "name": "裴擒虎",
+        "id": "5021"
+      }
+    ],
+    "count": 3,
+    "appearanceRate": 0.0245,
+    "avgPlacement": 4.6667,
+    "firstRate": 0.0,
+    "top3Rate": 0.3333,
+    "variants": [
+      {
+        "addedHeroes": [
+          {
+            "id": "1761"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "阿轲",
+            "id": "1161"
+          },
+          {
+            "name": "姜子牙",
+            "id": "1481"
+          },
+          {
+            "name": "韩信",
+            "id": "1501"
+          },
+          {
+            "name": "孙悟空",
+            "id": "1671"
+          },
+          {
+            "name": "杨玉环",
+            "id": "1761"
+          },
+          {
+            "name": "太乙真人",
+            "id": "1861"
+          },
+          {
+            "name": "裴擒虎",
+            "id": "5021"
+          }
+        ],
+        "lineupKey": "7|1161|1481|1501|1671|1761|1861|5021",
+        "appearanceRate": 0.3333,
+        "avgPlacement": 6.0,
+        "similarity": 0.8571,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 0.0
+      },
+      {
+        "addedHeroes": [
+          {
+            "id": "1991"
+          },
+          {
+            "id": "5211"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "阿轲",
+            "id": "1161"
+          },
+          {
+            "name": "姜子牙",
+            "id": "1481"
+          },
+          {
+            "name": "韩信",
+            "id": "1501"
+          },
+          {
+            "name": "孙悟空",
+            "id": "1671"
+          },
+          {
+            "name": "太乙真人",
+            "id": "1861"
+          },
+          {
+            "name": "公孙离",
+            "id": "1991"
+          },
+          {
+            "name": "裴擒虎",
+            "id": "5021"
+          },
+          {
+            "name": "海月",
+            "id": "5211"
+          }
+        ],
+        "lineupKey": "8|1161|1481|1501|1671|1861|1991|5021|5211",
+        "appearanceRate": 0.3333,
+        "avgPlacement": 2.0,
+        "similarity": 0.75,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 1.0
+      }
+    ],
+    "heroEquipment": [
+      {
+        "avgLevel": 550.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.6667,
+        "count": 3,
+        "heroId": "1161",
+        "averageItemCount": 2.6667,
+        "top3Rate": 0.3333,
+        "mvpRate": 0.3333,
+        "builds": [
+          {
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.3333,
+            "itemIds": [
+              "641004",
+              "641010",
+              "644114"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "分身镜",
+              "凝渊",
+              "怒莲之刺"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.3333,
+            "itemIds": [
+              "641010",
+              "643603",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "凝渊",
+              "近卫荣耀",
+              "炽热支配者"
+            ],
+            "top3Rate": 0.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "阿轲",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "641010",
+            "itemName": "凝渊",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.6667,
+            "count": 2,
+            "firstRate": 0.0,
+            "top3Rate": 0.5
+          },
+          {
+            "itemId": "641001",
+            "itemName": "学识宝石",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "641004",
+            "itemName": "分身镜",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643501",
+            "itemName": "霸者重铠",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643603",
+            "itemName": "近卫荣耀",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "644114",
+            "itemName": "怒莲之刺",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 195.3333,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.6667,
+        "count": 3,
+        "heroId": "1481",
+        "averageItemCount": 0.6667,
+        "top3Rate": 0.3333,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.3333,
+        "heroName": "姜子牙",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643603",
+            "itemName": "近卫荣耀",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "644117",
+            "itemName": "阿科米亚之子",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 322.6667,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.6667,
+        "count": 3,
+        "heroId": "1501",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.3333,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.3333,
+        "heroName": "韩信",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 258.6667,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.6667,
+        "count": 3,
+        "heroId": "1671",
+        "averageItemCount": 0.3333,
+        "top3Rate": 0.3333,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.3333,
+        "heroName": "孙悟空",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "810097",
+            "itemName": "极影·形昭",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 178.3333,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.6667,
+        "count": 3,
+        "heroId": "1861",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.3333,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.3333,
+        "heroName": "太乙真人",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 405.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.6667,
+        "count": 3,
+        "heroId": "5021",
+        "averageItemCount": 0.6667,
+        "top3Rate": 0.3333,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.6667,
+        "heroName": "裴擒虎",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.6667,
+            "count": 2,
+            "firstRate": 0.0,
+            "top3Rate": 0.5
+          }
+        ]
+      },
+      {
+        "avgLevel": 48.0,
+        "appearanceRate": 0.3333,
+        "avgPlacement": 6.0,
+        "count": 1,
+        "heroId": "1761",
+        "averageItemCount": 1.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "杨玉环",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643602",
+            "itemName": "极寒风暴",
+            "avgPlacement": 6.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 13.0,
+        "appearanceRate": 0.3333,
+        "avgPlacement": 2.0,
+        "count": 1,
+        "heroId": "1991",
+        "averageItemCount": 0.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "公孙离",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 608.0,
+        "appearanceRate": 0.3333,
+        "avgPlacement": 2.0,
+        "count": 1,
+        "heroId": "5211",
+        "averageItemCount": 1.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "海月",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643502",
+            "itemName": "不死鸟之眼",
+            "avgPlacement": 2.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 550.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.6667,
+        "itemIds": [
+          "641004",
+          "641010",
+          "644114"
+        ],
+        "count": 3,
+        "heroId": "1161",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "分身镜",
+          "凝渊",
+          "怒莲之刺"
+        ]
+      },
+      {
+        "avgLevel": 258.6667,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "810097"
+        ],
+        "count": 3,
+        "heroId": "1671",
+        "awakenedRate": 0.3333,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "极影·形昭"
+        ]
+      },
+      {
+        "avgLevel": 405.0,
+        "recommendationCount": 2,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "643803"
+        ],
+        "count": 3,
+        "heroId": "5021",
+        "awakenedRate": 0.6667,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "炽热支配者"
+        ]
+      },
+      {
+        "avgLevel": 195.3333,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 3,
+        "heroId": "1481",
+        "awakenedRate": 0.3333,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 322.6667,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 3,
+        "heroId": "1501",
+        "awakenedRate": 0.3333,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 178.3333,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 3,
+        "heroId": "1861",
+        "awakenedRate": 0.3333,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 48.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.3333,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1761",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 13.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.3333,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1991",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 608.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.3333,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "5211",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      }
+    ],
+    "lookupKey": "6|1161|1481|1501|1671|1861|5021",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "123"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

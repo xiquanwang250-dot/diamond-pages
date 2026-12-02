@@ -1,0 +1,514 @@
+{
+  "detail": {
+    "lineupKey": "8|1441|1751|1861|1951|1991|3551|5051|5061",
+    "heroes": [
+      {
+        "name": "程咬金",
+        "id": "1441"
+      },
+      {
+        "name": "钟馗",
+        "id": "1751"
+      },
+      {
+        "name": "太乙真人",
+        "id": "1861"
+      },
+      {
+        "name": "百里玄策",
+        "id": "1951"
+      },
+      {
+        "name": "公孙离",
+        "id": "1991"
+      },
+      {
+        "name": "艾琳",
+        "id": "3551"
+      },
+      {
+        "name": "瑶",
+        "id": "5051"
+      },
+      {
+        "name": "云中君",
+        "id": "5061"
+      }
+    ],
+    "count": 1,
+    "appearanceRate": 0.0117,
+    "avgPlacement": 3.0,
+    "firstRate": 0.0,
+    "top3Rate": 1.0,
+    "variants": [],
+    "heroEquipment": [
+      {
+        "avgLevel": 411.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "1441",
+        "averageItemCount": 1.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "程咬金",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 336.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "1751",
+        "averageItemCount": 1.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "钟馗",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 398.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "1861",
+        "averageItemCount": 3.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "itemIds": [
+              "643504",
+              "643703",
+              "643805"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "红莲炎甲",
+              "名刀·司命",
+              "御灵之纱"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "太乙真人",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643504",
+            "itemName": "红莲炎甲",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643805",
+            "itemName": "御灵之纱",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 999.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "1951",
+        "averageItemCount": 3.0,
+        "top3Rate": 1.0,
+        "mvpRate": 1.0,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "itemIds": [
+              "641007",
+              "644112",
+              "810250"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "热血拳套",
+              "强敌克星",
+              "碎星锤"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "百里玄策",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "641007",
+            "itemName": "热血拳套",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "644112",
+            "itemName": "强敌克星",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810250",
+            "itemName": "碎星锤",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 423.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "1991",
+        "averageItemCount": 0.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "公孙离",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 236.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "3551",
+        "averageItemCount": 3.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "itemIds": [
+              "643302",
+              "643703",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "破晓",
+              "名刀·司命",
+              "炽热支配者"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "艾琳",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643302",
+            "itemName": "破晓",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 374.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "5051",
+        "averageItemCount": 2.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "瑶",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643603",
+            "itemName": "近卫荣耀",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 489.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "5061",
+        "averageItemCount": 0.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "云中君",
+        "firstRate": 0.0,
+        "items": []
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 398.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 1.0,
+        "itemIds": [
+          "643504",
+          "643703",
+          "643805"
+        ],
+        "count": 1,
+        "heroId": "1861",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "红莲炎甲",
+          "名刀·司命",
+          "御灵之纱"
+        ]
+      },
+      {
+        "avgLevel": 999.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 1.0,
+        "itemIds": [
+          "641007",
+          "644112",
+          "810250"
+        ],
+        "count": 1,
+        "heroId": "1951",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "热血拳套",
+          "强敌克星",
+          "碎星锤"
+        ]
+      },
+      {
+        "avgLevel": 236.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 1.0,
+        "itemIds": [
+          "643302",
+          "643703",
+          "643803"
+        ],
+        "count": 1,
+        "heroId": "3551",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "破晓",
+          "名刀·司命",
+          "炽热支配者"
+        ]
+      },
+      {
+        "avgLevel": 411.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "643703"
+        ],
+        "count": 1,
+        "heroId": "1441",
+        "awakenedRate": 1.0,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "名刀·司命"
+        ]
+      },
+      {
+        "avgLevel": 336.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "643703"
+        ],
+        "count": 1,
+        "heroId": "1751",
+        "awakenedRate": 1.0,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "名刀·司命"
+        ]
+      },
+      {
+        "avgLevel": 423.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1991",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 374.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "5051",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 489.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "5061",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      }
+    ],
+    "lookupKey": "8|1441|1751|1861|1951|1991|3551|5051|5061",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "101"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

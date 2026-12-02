@@ -1,0 +1,417 @@
+{
+  "detail": {
+    "lineupKey": "6|1461|1591|1661|1831|5031|5141",
+    "heroes": [
+      {
+        "name": "露娜",
+        "id": "1461"
+      },
+      {
+        "name": "朵莉亚",
+        "id": "1591"
+      },
+      {
+        "name": "亚瑟",
+        "id": "1661"
+      },
+      {
+        "name": "雅典娜",
+        "id": "1831"
+      },
+      {
+        "name": "狂铁",
+        "id": "5031"
+      },
+      {
+        "name": "亚连",
+        "id": "5141"
+      }
+    ],
+    "count": 2,
+    "appearanceRate": 0.0159,
+    "avgPlacement": 4.0,
+    "firstRate": 0.0,
+    "top3Rate": 0.5,
+    "variants": [
+      {
+        "addedHeroes": [
+          {
+            "id": "1671"
+          }
+        ],
+        "removedHeroes": [
+          {
+            "id": "1591"
+          }
+        ],
+        "heroes": [
+          {
+            "name": "露娜",
+            "id": "1461"
+          },
+          {
+            "name": "亚瑟",
+            "id": "1661"
+          },
+          {
+            "name": "孙悟空",
+            "id": "1671"
+          },
+          {
+            "name": "雅典娜",
+            "id": "1831"
+          },
+          {
+            "name": "狂铁",
+            "id": "5031"
+          },
+          {
+            "name": "亚连",
+            "id": "5141"
+          }
+        ],
+        "lineupKey": "6|1461|1661|1671|1831|5031|5141",
+        "appearanceRate": 0.5,
+        "avgPlacement": 3.0,
+        "similarity": 0.7143,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 1.0
+      }
+    ],
+    "heroEquipment": [
+      {
+        "avgLevel": 39.5,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.0,
+        "count": 2,
+        "heroId": "1461",
+        "averageItemCount": 2.5,
+        "top3Rate": 0.5,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.5,
+            "itemIds": [
+              "643404",
+              "643501",
+              "643705"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "聚灵水晶",
+              "霸者重铠",
+              "魔律之刃"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "露娜",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643404",
+            "itemName": "聚灵水晶",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.5,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643501",
+            "itemName": "霸者重铠",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.5,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.5,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643705",
+            "itemName": "魔律之刃",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.5,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "644108",
+            "itemName": "根源之力",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.5,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 9.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.0,
+        "count": 2,
+        "heroId": "1661",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.5,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "亚瑟",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 2.5,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.0,
+        "count": 2,
+        "heroId": "1831",
+        "averageItemCount": 0.5,
+        "top3Rate": 0.5,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "雅典娜",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643602",
+            "itemName": "极寒风暴",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.5,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 8.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.0,
+        "count": 2,
+        "heroId": "5031",
+        "averageItemCount": 0.5,
+        "top3Rate": 0.5,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "狂铁",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.5,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 8.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.0,
+        "count": 2,
+        "heroId": "5141",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.5,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "亚连",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 30.0,
+        "appearanceRate": 0.5,
+        "avgPlacement": 5.0,
+        "count": 1,
+        "heroId": "1591",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "朵莉亚",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 41.0,
+        "appearanceRate": 0.5,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "1671",
+        "averageItemCount": 0.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "孙悟空",
+        "firstRate": 0.0,
+        "items": []
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 39.5,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.5,
+        "itemIds": [
+          "643404",
+          "643501",
+          "643705"
+        ],
+        "count": 2,
+        "heroId": "1461",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "聚灵水晶",
+          "霸者重铠",
+          "魔律之刃"
+        ]
+      },
+      {
+        "avgLevel": 2.5,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "643602"
+        ],
+        "count": 2,
+        "heroId": "1831",
+        "awakenedRate": 0.0,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "极寒风暴"
+        ]
+      },
+      {
+        "avgLevel": 8.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "643703"
+        ],
+        "count": 2,
+        "heroId": "5031",
+        "awakenedRate": 0.0,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "名刀·司命"
+        ]
+      },
+      {
+        "avgLevel": 9.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 2,
+        "heroId": "1661",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 8.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 2,
+        "heroId": "5141",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 30.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.5,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1591",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 41.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.5,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1671",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      }
+    ],
+    "lookupKey": "6|1461|1591|1661|1831|5031|5141",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "149"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

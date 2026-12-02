@@ -1,0 +1,711 @@
+{
+  "detail": {
+    "lineupKey": "5|1161|1311|1501|1671|5021",
+    "heroes": [
+      {
+        "name": "阿轲",
+        "id": "1161"
+      },
+      {
+        "name": "李白",
+        "id": "1311"
+      },
+      {
+        "name": "韩信",
+        "id": "1501"
+      },
+      {
+        "name": "孙悟空",
+        "id": "1671"
+      },
+      {
+        "name": "裴擒虎",
+        "id": "5021"
+      }
+    ],
+    "count": 5,
+    "appearanceRate": 0.0408,
+    "avgPlacement": 4.4,
+    "firstRate": 0.0,
+    "top3Rate": 0.0,
+    "variants": [
+      {
+        "addedHeroes": [
+          {
+            "id": "1861"
+          },
+          {
+            "id": "1951"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "阿轲",
+            "id": "1161"
+          },
+          {
+            "name": "李白",
+            "id": "1311"
+          },
+          {
+            "name": "韩信",
+            "id": "1501"
+          },
+          {
+            "name": "孙悟空",
+            "id": "1671"
+          },
+          {
+            "name": "太乙真人",
+            "id": "1861"
+          },
+          {
+            "name": "百里玄策",
+            "id": "1951"
+          },
+          {
+            "name": "裴擒虎",
+            "id": "5021"
+          }
+        ],
+        "lineupKey": "7|1161|1311|1501|1671|1861|1951|5021",
+        "appearanceRate": 0.4,
+        "avgPlacement": 4.5,
+        "similarity": 0.7143,
+        "count": 2,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 0.0
+      },
+      {
+        "addedHeroes": [
+          {
+            "id": "1951"
+          },
+          {
+            "id": "5051"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "阿轲",
+            "id": "1161"
+          },
+          {
+            "name": "李白",
+            "id": "1311"
+          },
+          {
+            "name": "韩信",
+            "id": "1501"
+          },
+          {
+            "name": "孙悟空",
+            "id": "1671"
+          },
+          {
+            "name": "百里玄策",
+            "id": "1951"
+          },
+          {
+            "name": "裴擒虎",
+            "id": "5021"
+          },
+          {
+            "name": "瑶",
+            "id": "5051"
+          }
+        ],
+        "lineupKey": "7|1161|1311|1501|1671|1951|5021|5051",
+        "appearanceRate": 0.2,
+        "avgPlacement": 4.0,
+        "similarity": 0.7143,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 0.0
+      }
+    ],
+    "heroEquipment": [
+      {
+        "avgLevel": 325.6,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.4,
+        "count": 5,
+        "heroId": "1161",
+        "averageItemCount": 2.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.4,
+        "builds": [
+          {
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.2,
+            "itemIds": [
+              "643103",
+              "643402",
+              "643601"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "无尽巨剑",
+              "法源之杯",
+              "不祥征兆"
+            ],
+            "top3Rate": 0.0
+          },
+          {
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "itemIds": [
+              "643103",
+              "643803",
+              "810077"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "无尽巨剑",
+              "炽热支配者",
+              "符文大剑"
+            ],
+            "top3Rate": 0.0
+          }
+        ],
+        "awakenedRate": 0.6,
+        "heroName": "阿轲",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643103",
+            "itemName": "无尽巨剑",
+            "avgPlacement": 4.5,
+            "appearanceRate": 0.4,
+            "count": 2,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.4,
+            "count": 2,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "641010",
+            "itemName": "凝渊",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643304",
+            "itemName": "铸梦·逐风",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643402",
+            "itemName": "法源之杯",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643601",
+            "itemName": "不祥征兆",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "644112",
+            "itemName": "强敌克星",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "810077",
+            "itemName": "符文大剑",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 116.8,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.4,
+        "count": 5,
+        "heroId": "1311",
+        "averageItemCount": 0.2,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "李白",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643404",
+            "itemName": "聚灵水晶",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 139.8,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.4,
+        "count": 5,
+        "heroId": "1501",
+        "averageItemCount": 0.6,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "itemIds": [
+              "643502",
+              "643702",
+              "643805"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "不死鸟之眼",
+              "冥王",
+              "御灵之纱"
+            ],
+            "top3Rate": 0.0
+          }
+        ],
+        "awakenedRate": 0.2,
+        "heroName": "韩信",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643502",
+            "itemName": "不死鸟之眼",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643702",
+            "itemName": "冥王",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643805",
+            "itemName": "御灵之纱",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 229.8,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.4,
+        "count": 5,
+        "heroId": "1671",
+        "averageItemCount": 1.2,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "itemIds": [
+              "641010",
+              "643304",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "凝渊",
+              "铸梦·逐风",
+              "炽热支配者"
+            ],
+            "top3Rate": 0.0
+          },
+          {
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.2,
+            "itemIds": [
+              "643504",
+              "643803",
+              "643804"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "红莲炎甲",
+              "炽热支配者",
+              "生命魔典"
+            ],
+            "top3Rate": 0.0
+          }
+        ],
+        "awakenedRate": 0.4,
+        "heroName": "孙悟空",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 4.5,
+            "appearanceRate": 0.4,
+            "count": 2,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "641010",
+            "itemName": "凝渊",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643304",
+            "itemName": "铸梦·逐风",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643504",
+            "itemName": "红莲炎甲",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643804",
+            "itemName": "生命魔典",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 208.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.4,
+        "count": 5,
+        "heroId": "5021",
+        "averageItemCount": 0.6,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "itemIds": [
+              "643304",
+              "643803",
+              "644102"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "铸梦·逐风",
+              "炽热支配者",
+              "破阵战芒"
+            ],
+            "top3Rate": 0.0
+          }
+        ],
+        "awakenedRate": 0.2,
+        "heroName": "裴擒虎",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643304",
+            "itemName": "铸梦·逐风",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "644102",
+            "itemName": "破阵战芒",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 137.0,
+        "appearanceRate": 0.6,
+        "avgPlacement": 4.3333,
+        "count": 3,
+        "heroId": "1951",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "百里玄策",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 137.5,
+        "appearanceRate": 0.4,
+        "avgPlacement": 4.5,
+        "count": 2,
+        "heroId": "1861",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.5,
+        "heroName": "太乙真人",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 71.0,
+        "appearanceRate": 0.2,
+        "avgPlacement": 4.0,
+        "count": 1,
+        "heroId": "5051",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "瑶",
+        "firstRate": 0.0,
+        "items": []
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 325.6,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.4,
+        "itemIds": [
+          "643103",
+          "643402",
+          "643601"
+        ],
+        "count": 5,
+        "heroId": "1161",
+        "awakenedRate": 0.6,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "无尽巨剑",
+          "法源之杯",
+          "不祥征兆"
+        ]
+      },
+      {
+        "avgLevel": 139.8,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.2,
+        "itemIds": [
+          "643502",
+          "643702",
+          "643805"
+        ],
+        "count": 5,
+        "heroId": "1501",
+        "awakenedRate": 0.2,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "不死鸟之眼",
+          "冥王",
+          "御灵之纱"
+        ]
+      },
+      {
+        "avgLevel": 229.8,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.4,
+        "itemIds": [
+          "641010",
+          "643304",
+          "643803"
+        ],
+        "count": 5,
+        "heroId": "1671",
+        "awakenedRate": 0.4,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "凝渊",
+          "铸梦·逐风",
+          "炽热支配者"
+        ]
+      },
+      {
+        "avgLevel": 116.8,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "643404"
+        ],
+        "count": 5,
+        "heroId": "1311",
+        "awakenedRate": 0.0,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "聚灵水晶"
+        ]
+      },
+      {
+        "avgLevel": 208.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.2,
+        "itemIds": [],
+        "count": 5,
+        "heroId": "5021",
+        "awakenedRate": 0.2,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 137.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.6,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 3,
+        "heroId": "1951",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 137.5,
+        "recommendationCount": 0,
+        "appearanceRate": 0.4,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 2,
+        "heroId": "1861",
+        "awakenedRate": 0.5,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 71.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.2,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "5051",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      }
+    ],
+    "lookupKey": "5|1161|1311|1501|1671|5021",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "123"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

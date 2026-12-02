@@ -1,0 +1,702 @@
+{
+  "detail": {
+    "lineupKey": "5|1891|31191|5051|5171|5771",
+    "heroes": [
+      {
+        "name": "鬼谷子",
+        "id": "1891"
+      },
+      {
+        "name": "始祖熊灵",
+        "id": "31191"
+      },
+      {
+        "name": "瑶",
+        "id": "5051"
+      },
+      {
+        "name": "大司命",
+        "id": "5171"
+      },
+      {
+        "name": "少司缘",
+        "id": "5771"
+      }
+    ],
+    "count": 3,
+    "appearanceRate": 0.0102,
+    "avgPlacement": 3.3333,
+    "firstRate": 0.3333,
+    "top3Rate": 0.6667,
+    "variants": [
+      {
+        "addedHeroes": [
+          {
+            "id": "1871"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "东皇太一",
+            "id": "1871"
+          },
+          {
+            "name": "鬼谷子",
+            "id": "1891"
+          },
+          {
+            "name": "始祖熊灵",
+            "id": "31191"
+          },
+          {
+            "name": "瑶",
+            "id": "5051"
+          },
+          {
+            "name": "大司命",
+            "id": "5171"
+          },
+          {
+            "name": "少司缘",
+            "id": "5771"
+          }
+        ],
+        "lineupKey": "6|1871|1891|31191|5051|5171|5771",
+        "appearanceRate": 0.3333,
+        "avgPlacement": 3.0,
+        "similarity": 0.8333,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 1.0
+      },
+      {
+        "addedHeroes": [
+          {
+            "id": "1501"
+          },
+          {
+            "id": "5191"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "韩信",
+            "id": "1501"
+          },
+          {
+            "name": "鬼谷子",
+            "id": "1891"
+          },
+          {
+            "name": "始祖熊灵",
+            "id": "31191"
+          },
+          {
+            "name": "瑶",
+            "id": "5051"
+          },
+          {
+            "name": "大司命",
+            "id": "5171"
+          },
+          {
+            "name": "敖隐",
+            "id": "5191"
+          },
+          {
+            "name": "少司缘",
+            "id": "5771"
+          }
+        ],
+        "lineupKey": "7|1501|1891|31191|5051|5171|5191|5771",
+        "appearanceRate": 0.3333,
+        "avgPlacement": 6.0,
+        "similarity": 0.7143,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 0.0
+      }
+    ],
+    "heroEquipment": [
+      {
+        "avgLevel": 129.6667,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.3333,
+        "count": 3,
+        "heroId": "1891",
+        "averageItemCount": 1.0,
+        "top3Rate": 0.6667,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.6667,
+        "heroName": "鬼谷子",
+        "firstRate": 0.3333,
+        "items": [
+          {
+            "itemId": "42101",
+            "itemName": "玄微之种",
+            "avgPlacement": 3.3333,
+            "appearanceRate": 1.0,
+            "count": 3,
+            "firstRate": 0.3333,
+            "top3Rate": 0.6667
+          }
+        ]
+      },
+      {
+        "avgLevel": 621.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.3333,
+        "count": 3,
+        "heroId": "31191",
+        "averageItemCount": 2.6667,
+        "top3Rate": 0.6667,
+        "mvpRate": 1.0,
+        "builds": [
+          {
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.3333,
+            "itemIds": [
+              "641007",
+              "644106",
+              "810075"
+            ],
+            "count": 1,
+            "firstRate": 1.0,
+            "itemNames": [
+              "热血拳套",
+              "光辉圣铠",
+              "砂之守卫"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "itemIds": [
+              "641010",
+              "643501",
+              "643804"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "凝渊",
+              "霸者重铠",
+              "生命魔典"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "始祖熊灵",
+        "firstRate": 0.3333,
+        "items": [
+          {
+            "itemId": "42101",
+            "itemName": "玄微之种",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "641001",
+            "itemName": "学识宝石",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "641007",
+            "itemName": "热血拳套",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "641010",
+            "itemName": "凝渊",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643501",
+            "itemName": "霸者重铠",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643804",
+            "itemName": "生命魔典",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "644106",
+            "itemName": "光辉圣铠",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810075",
+            "itemName": "砂之守卫",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 313.3333,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.3333,
+        "count": 3,
+        "heroId": "5051",
+        "averageItemCount": 2.0,
+        "top3Rate": 0.6667,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "itemIds": [
+              "42101",
+              "643403",
+              "810222"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "玄微之种",
+              "破茧之衣",
+              "逐日之弓"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "瑶",
+        "firstRate": 0.3333,
+        "items": [
+          {
+            "itemId": "42101",
+            "itemName": "玄微之种",
+            "avgPlacement": 3.3333,
+            "appearanceRate": 1.0,
+            "count": 3,
+            "firstRate": 0.3333,
+            "top3Rate": 0.6667
+          },
+          {
+            "itemId": "643403",
+            "itemName": "破茧之衣",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.6667,
+            "count": 2,
+            "firstRate": 0.5,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810222",
+            "itemName": "逐日之弓",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 295.6667,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.3333,
+        "count": 3,
+        "heroId": "5171",
+        "averageItemCount": 1.6667,
+        "top3Rate": 0.6667,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "itemIds": [
+              "643302",
+              "643304",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "破晓",
+              "铸梦·逐风",
+              "炽热支配者"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 0.6667,
+        "heroName": "大司命",
+        "firstRate": 0.3333,
+        "items": [
+          {
+            "itemId": "42101",
+            "itemName": "玄微之种",
+            "avgPlacement": 3.5,
+            "appearanceRate": 0.6667,
+            "count": 2,
+            "firstRate": 0.5,
+            "top3Rate": 0.5
+          },
+          {
+            "itemId": "643302",
+            "itemName": "破晓",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643304",
+            "itemName": "铸梦·逐风",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 471.3333,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.3333,
+        "count": 3,
+        "heroId": "5771",
+        "averageItemCount": 0.6667,
+        "top3Rate": 0.6667,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.6667,
+        "heroName": "少司缘",
+        "firstRate": 0.3333,
+        "items": [
+          {
+            "itemId": "42101",
+            "itemName": "玄微之种",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.6667,
+            "count": 2,
+            "firstRate": 0.5,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 17.0,
+        "appearanceRate": 0.3333,
+        "avgPlacement": 6.0,
+        "count": 1,
+        "heroId": "1501",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "韩信",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 580.0,
+        "appearanceRate": 0.3333,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "1871",
+        "averageItemCount": 3.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "itemIds": [
+              "643103",
+              "643304",
+              "643703"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "无尽巨剑",
+              "铸梦·逐风",
+              "名刀·司命"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 0.0,
+        "heroName": "东皇太一",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643103",
+            "itemName": "无尽巨剑",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643304",
+            "itemName": "铸梦·逐风",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 1.0,
+        "appearanceRate": 0.3333,
+        "avgPlacement": 6.0,
+        "count": 1,
+        "heroId": "5191",
+        "averageItemCount": 1.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "敖隐",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "42101",
+            "itemName": "玄微之种",
+            "avgPlacement": 6.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 621.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.6667,
+        "itemIds": [
+          "641007",
+          "644106",
+          "810075"
+        ],
+        "count": 3,
+        "heroId": "31191",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "热血拳套",
+          "光辉圣铠",
+          "砂之守卫"
+        ]
+      },
+      {
+        "avgLevel": 313.3333,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.3333,
+        "itemIds": [
+          "42101",
+          "643403",
+          "810222"
+        ],
+        "count": 3,
+        "heroId": "5051",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "玄微之种",
+          "破茧之衣",
+          "逐日之弓"
+        ]
+      },
+      {
+        "avgLevel": 295.6667,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.3333,
+        "itemIds": [
+          "643302",
+          "643304",
+          "643803"
+        ],
+        "count": 3,
+        "heroId": "5171",
+        "awakenedRate": 0.6667,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "破晓",
+          "铸梦·逐风",
+          "炽热支配者"
+        ]
+      },
+      {
+        "avgLevel": 129.6667,
+        "recommendationCount": 3,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "42101"
+        ],
+        "count": 3,
+        "heroId": "1891",
+        "awakenedRate": 0.6667,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "玄微之种"
+        ]
+      },
+      {
+        "avgLevel": 471.3333,
+        "recommendationCount": 2,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "42101"
+        ],
+        "count": 3,
+        "heroId": "5771",
+        "awakenedRate": 0.6667,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "玄微之种"
+        ]
+      },
+      {
+        "avgLevel": 17.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.3333,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1501",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 580.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.3333,
+        "threeItemRate": 1.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1871",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 1.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.3333,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "5191",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      }
+    ],
+    "lookupKey": "5|1891|31191|5051|5171|5771",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "121"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

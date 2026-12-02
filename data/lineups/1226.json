@@ -1,0 +1,514 @@
+{
+  "detail": {
+    "lineupKey": "8|1101|1231|1861|1871|1891|1991|5051|5181",
+    "heroes": [
+      {
+        "name": "嬴政",
+        "id": "1101"
+      },
+      {
+        "name": "吕布",
+        "id": "1231"
+      },
+      {
+        "name": "太乙真人",
+        "id": "1861"
+      },
+      {
+        "name": "东皇太一",
+        "id": "1871"
+      },
+      {
+        "name": "鬼谷子",
+        "id": "1891"
+      },
+      {
+        "name": "公孙离",
+        "id": "1991"
+      },
+      {
+        "name": "瑶",
+        "id": "5051"
+      },
+      {
+        "name": "马超",
+        "id": "5181"
+      }
+    ],
+    "count": 1,
+    "appearanceRate": 0.011,
+    "avgPlacement": 3.0,
+    "firstRate": 0.0,
+    "top3Rate": 1.0,
+    "variants": [],
+    "heroEquipment": [
+      {
+        "avgLevel": 256.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "1101",
+        "averageItemCount": 0.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "嬴政",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 362.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "1231",
+        "averageItemCount": 3.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "itemIds": [
+              "643208",
+              "643403",
+              "643704"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "自然法杖",
+              "破茧之衣",
+              "红魔"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "吕布",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643208",
+            "itemName": "自然法杖",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643403",
+            "itemName": "破茧之衣",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643704",
+            "itemName": "红魔",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 249.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "1861",
+        "averageItemCount": 0.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "太乙真人",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 999.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "1871",
+        "averageItemCount": 2.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "东皇太一",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "42101",
+            "itemName": "玄微之种",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810096",
+            "itemName": "夺魂刃",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 315.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "1891",
+        "averageItemCount": 1.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "鬼谷子",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643403",
+            "itemName": "破茧之衣",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 390.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "1991",
+        "averageItemCount": 1.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "公孙离",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643403",
+            "itemName": "破茧之衣",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 346.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "5051",
+        "averageItemCount": 3.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "itemIds": [
+              "42101",
+              "643403",
+              "643603"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "玄微之种",
+              "破茧之衣",
+              "近卫荣耀"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "瑶",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "42101",
+            "itemName": "玄微之种",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643403",
+            "itemName": "破茧之衣",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643603",
+            "itemName": "近卫荣耀",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 882.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "5181",
+        "averageItemCount": 3.0,
+        "top3Rate": 1.0,
+        "mvpRate": 1.0,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "itemIds": [
+              "641010",
+              "643208",
+              "644116"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "凝渊",
+              "自然法杖",
+              "机器头"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "马超",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "641010",
+            "itemName": "凝渊",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643208",
+            "itemName": "自然法杖",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "644116",
+            "itemName": "机器头",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 362.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 1.0,
+        "itemIds": [
+          "643208",
+          "643403",
+          "643704"
+        ],
+        "count": 1,
+        "heroId": "1231",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "自然法杖",
+          "破茧之衣",
+          "红魔"
+        ]
+      },
+      {
+        "avgLevel": 346.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 1.0,
+        "itemIds": [
+          "42101",
+          "643403",
+          "643603"
+        ],
+        "count": 1,
+        "heroId": "5051",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "玄微之种",
+          "破茧之衣",
+          "近卫荣耀"
+        ]
+      },
+      {
+        "avgLevel": 882.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 1.0,
+        "itemIds": [
+          "641010",
+          "643208",
+          "644116"
+        ],
+        "count": 1,
+        "heroId": "5181",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "凝渊",
+          "自然法杖",
+          "机器头"
+        ]
+      },
+      {
+        "avgLevel": 315.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "643403"
+        ],
+        "count": 1,
+        "heroId": "1891",
+        "awakenedRate": 0.0,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "破茧之衣"
+        ]
+      },
+      {
+        "avgLevel": 390.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "643403"
+        ],
+        "count": 1,
+        "heroId": "1991",
+        "awakenedRate": 1.0,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "破茧之衣"
+        ]
+      },
+      {
+        "avgLevel": 256.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1101",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 249.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1861",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 999.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1871",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      }
+    ],
+    "lookupKey": "8|1101|1231|1861|1871|1891|1991|5051|5181",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "110"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

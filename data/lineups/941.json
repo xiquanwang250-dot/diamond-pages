@@ -1,0 +1,594 @@
+{
+  "detail": {
+    "lineupKey": "5|1321|1461|1591|1961|5031",
+    "heroes": [
+      {
+        "name": "马可波罗",
+        "id": "1321"
+      },
+      {
+        "name": "露娜",
+        "id": "1461"
+      },
+      {
+        "name": "朵莉亚",
+        "id": "1591"
+      },
+      {
+        "name": "百里守约",
+        "id": "1961"
+      },
+      {
+        "name": "狂铁",
+        "id": "5031"
+      }
+    ],
+    "count": 4,
+    "appearanceRate": 0.0333,
+    "avgPlacement": 4.75,
+    "firstRate": 0.0,
+    "top3Rate": 0.25,
+    "variants": [
+      {
+        "addedHeroes": [
+          {
+            "id": "1421"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "马可波罗",
+            "id": "1321"
+          },
+          {
+            "name": "安琪拉",
+            "id": "1421"
+          },
+          {
+            "name": "露娜",
+            "id": "1461"
+          },
+          {
+            "name": "朵莉亚",
+            "id": "1591"
+          },
+          {
+            "name": "百里守约",
+            "id": "1961"
+          },
+          {
+            "name": "狂铁",
+            "id": "5031"
+          }
+        ],
+        "lineupKey": "6|1321|1421|1461|1591|1961|5031",
+        "appearanceRate": 0.25,
+        "avgPlacement": 3.0,
+        "similarity": 0.8333,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 1.0
+      },
+      {
+        "addedHeroes": [
+          {
+            "id": "1661"
+          },
+          {
+            "id": "5141"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "马可波罗",
+            "id": "1321"
+          },
+          {
+            "name": "露娜",
+            "id": "1461"
+          },
+          {
+            "name": "朵莉亚",
+            "id": "1591"
+          },
+          {
+            "name": "亚瑟",
+            "id": "1661"
+          },
+          {
+            "name": "百里守约",
+            "id": "1961"
+          },
+          {
+            "name": "狂铁",
+            "id": "5031"
+          },
+          {
+            "name": "亚连",
+            "id": "5141"
+          }
+        ],
+        "lineupKey": "7|1321|1461|1591|1661|1961|5031|5141",
+        "appearanceRate": 0.25,
+        "avgPlacement": 5.0,
+        "similarity": 0.7143,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 0.0
+      },
+      {
+        "addedHeroes": [
+          {
+            "id": "1831"
+          },
+          {
+            "id": "5141"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "马可波罗",
+            "id": "1321"
+          },
+          {
+            "name": "露娜",
+            "id": "1461"
+          },
+          {
+            "name": "朵莉亚",
+            "id": "1591"
+          },
+          {
+            "name": "雅典娜",
+            "id": "1831"
+          },
+          {
+            "name": "百里守约",
+            "id": "1961"
+          },
+          {
+            "name": "狂铁",
+            "id": "5031"
+          },
+          {
+            "name": "亚连",
+            "id": "5141"
+          }
+        ],
+        "lineupKey": "7|1321|1461|1591|1831|1961|5031|5141",
+        "appearanceRate": 0.25,
+        "avgPlacement": 6.0,
+        "similarity": 0.7143,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 0.0
+      }
+    ],
+    "heroEquipment": [
+      {
+        "avgLevel": 145.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.75,
+        "count": 4,
+        "heroId": "1321",
+        "averageItemCount": 1.75,
+        "top3Rate": 0.25,
+        "mvpRate": 0.25,
+        "builds": [
+          {
+            "avgPlacement": 5.5,
+            "appearanceRate": 0.5,
+            "itemIds": [
+              "643302",
+              "643402",
+              "643803"
+            ],
+            "count": 2,
+            "firstRate": 0.0,
+            "itemNames": [
+              "破晓",
+              "法源之杯",
+              "炽热支配者"
+            ],
+            "top3Rate": 0.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "马可波罗",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643302",
+            "itemName": "破晓",
+            "avgPlacement": 5.5,
+            "appearanceRate": 0.5,
+            "count": 2,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643402",
+            "itemName": "法源之杯",
+            "avgPlacement": 5.5,
+            "appearanceRate": 0.5,
+            "count": 2,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 5.5,
+            "appearanceRate": 0.5,
+            "count": 2,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643501",
+            "itemName": "霸者重铠",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 25.5,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.75,
+        "count": 4,
+        "heroId": "1461",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.25,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "露娜",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 47.75,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.75,
+        "count": 4,
+        "heroId": "1591",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.25,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.5,
+        "heroName": "朵莉亚",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 107.75,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.75,
+        "count": 4,
+        "heroId": "1961",
+        "averageItemCount": 1.0,
+        "top3Rate": 0.25,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "百里守约",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "641010",
+            "itemName": "凝渊",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643103",
+            "itemName": "无尽巨剑",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643208",
+            "itemName": "自然法杖",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "644114",
+            "itemName": "怒莲之刺",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 37.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.75,
+        "count": 4,
+        "heroId": "5031",
+        "averageItemCount": 0.25,
+        "top3Rate": 0.25,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.25,
+        "heroName": "狂铁",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "641009",
+            "itemName": "静谧之铃",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 81.0,
+        "appearanceRate": 0.5,
+        "avgPlacement": 5.5,
+        "count": 2,
+        "heroId": "5141",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.5,
+        "heroName": "亚连",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 8.0,
+        "appearanceRate": 0.25,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "1421",
+        "averageItemCount": 0.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "安琪拉",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 74.0,
+        "appearanceRate": 0.25,
+        "avgPlacement": 5.0,
+        "count": 1,
+        "heroId": "1661",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "亚瑟",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 74.0,
+        "appearanceRate": 0.25,
+        "avgPlacement": 6.0,
+        "count": 1,
+        "heroId": "1831",
+        "averageItemCount": 2.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "雅典娜",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643602",
+            "itemName": "极寒风暴",
+            "avgPlacement": 6.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "644115",
+            "itemName": "银莲庇佑",
+            "avgPlacement": 6.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 145.0,
+        "recommendationCount": 2,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.5,
+        "itemIds": [
+          "643302",
+          "643402",
+          "643803"
+        ],
+        "count": 4,
+        "heroId": "1321",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "破晓",
+          "法源之杯",
+          "炽热支配者"
+        ]
+      },
+      {
+        "avgLevel": 37.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "641009"
+        ],
+        "count": 4,
+        "heroId": "5031",
+        "awakenedRate": 0.25,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "静谧之铃"
+        ]
+      },
+      {
+        "avgLevel": 25.5,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 4,
+        "heroId": "1461",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 47.75,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 4,
+        "heroId": "1591",
+        "awakenedRate": 0.5,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 107.75,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 4,
+        "heroId": "1961",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 81.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.5,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 2,
+        "heroId": "5141",
+        "awakenedRate": 0.5,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 8.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.25,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1421",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 74.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.25,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1661",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 74.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.25,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1831",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      }
+    ],
+    "lookupKey": "5|1321|1461|1591|1961|5031",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "142"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

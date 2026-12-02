@@ -1,0 +1,142 @@
+{
+  "detail": {
+    "lineupKey": "1|1421",
+    "heroes": [
+      {
+        "name": "安琪拉",
+        "id": "1421"
+      }
+    ],
+    "count": 5,
+    "appearanceRate": 0.0126,
+    "avgPlacement": 5.6,
+    "firstRate": 0.0,
+    "top3Rate": 0.0,
+    "variants": [],
+    "heroEquipment": [
+      {
+        "avgLevel": 188.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 5.6,
+        "count": 5,
+        "heroId": "1421",
+        "averageItemCount": 0.6,
+        "top3Rate": 0.0,
+        "mvpRate": 0.2,
+        "builds": [
+          {
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.2,
+            "itemIds": [
+              "643402",
+              "643703",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "法源之杯",
+              "名刀·司命",
+              "炽热支配者"
+            ],
+            "top3Rate": 0.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "安琪拉",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643402",
+            "itemName": "法源之杯",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 188.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.2,
+        "itemIds": [
+          "643402",
+          "643703",
+          "643803"
+        ],
+        "count": 5,
+        "heroId": "1421",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "法源之杯",
+          "名刀·司命",
+          "炽热支配者"
+        ]
+      }
+    ],
+    "lookupKey": "1|1421",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "155"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

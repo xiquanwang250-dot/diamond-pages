@@ -1,0 +1,927 @@
+{
+  "detail": {
+    "lineupKey": "10|1331|1351|1441|1731|1751|1991|5021|5051|5091|5111",
+    "heroes": [
+      {
+        "name": "狄仁杰",
+        "id": "1331"
+      },
+      {
+        "name": "项羽",
+        "id": "1351"
+      },
+      {
+        "name": "程咬金",
+        "id": "1441"
+      },
+      {
+        "name": "李元芳",
+        "id": "1731"
+      },
+      {
+        "name": "钟馗",
+        "id": "1751"
+      },
+      {
+        "name": "公孙离",
+        "id": "1991"
+      },
+      {
+        "name": "裴擒虎",
+        "id": "5021"
+      },
+      {
+        "name": "瑶",
+        "id": "5051"
+      },
+      {
+        "name": "盾山",
+        "id": "5091"
+      },
+      {
+        "name": "猪八戒",
+        "id": "5111"
+      }
+    ],
+    "count": 4,
+    "appearanceRate": 0.0344,
+    "avgPlacement": 3.5,
+    "firstRate": 0.25,
+    "top3Rate": 0.5,
+    "variants": [
+      {
+        "addedHeroes": [],
+        "removedHeroes": [
+          {
+            "id": "1751"
+          },
+          {
+            "id": "1991"
+          }
+        ],
+        "heroes": [
+          {
+            "name": "狄仁杰",
+            "id": "1331"
+          },
+          {
+            "name": "项羽",
+            "id": "1351"
+          },
+          {
+            "name": "程咬金",
+            "id": "1441"
+          },
+          {
+            "name": "李元芳",
+            "id": "1731"
+          },
+          {
+            "name": "裴擒虎",
+            "id": "5021"
+          },
+          {
+            "name": "瑶",
+            "id": "5051"
+          },
+          {
+            "name": "盾山",
+            "id": "5091"
+          },
+          {
+            "name": "猪八戒",
+            "id": "5111"
+          }
+        ],
+        "lineupKey": "8|1331|1351|1441|1731|5021|5051|5091|5111",
+        "appearanceRate": 0.25,
+        "avgPlacement": 1.0,
+        "similarity": 0.8,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 1.0,
+        "top3Rate": 1.0
+      },
+      {
+        "addedHeroes": [],
+        "removedHeroes": [
+          {
+            "id": "1351"
+          },
+          {
+            "id": "5111"
+          }
+        ],
+        "heroes": [
+          {
+            "name": "狄仁杰",
+            "id": "1331"
+          },
+          {
+            "name": "程咬金",
+            "id": "1441"
+          },
+          {
+            "name": "李元芳",
+            "id": "1731"
+          },
+          {
+            "name": "钟馗",
+            "id": "1751"
+          },
+          {
+            "name": "公孙离",
+            "id": "1991"
+          },
+          {
+            "name": "裴擒虎",
+            "id": "5021"
+          },
+          {
+            "name": "瑶",
+            "id": "5051"
+          },
+          {
+            "name": "盾山",
+            "id": "5091"
+          }
+        ],
+        "lineupKey": "8|1331|1441|1731|1751|1991|5021|5051|5091",
+        "appearanceRate": 0.25,
+        "avgPlacement": 3.0,
+        "similarity": 0.8,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 1.0
+      },
+      {
+        "addedHeroes": [],
+        "removedHeroes": [
+          {
+            "id": "1351"
+          },
+          {
+            "id": "5051"
+          }
+        ],
+        "heroes": [
+          {
+            "name": "狄仁杰",
+            "id": "1331"
+          },
+          {
+            "name": "程咬金",
+            "id": "1441"
+          },
+          {
+            "name": "李元芳",
+            "id": "1731"
+          },
+          {
+            "name": "钟馗",
+            "id": "1751"
+          },
+          {
+            "name": "公孙离",
+            "id": "1991"
+          },
+          {
+            "name": "裴擒虎",
+            "id": "5021"
+          },
+          {
+            "name": "盾山",
+            "id": "5091"
+          },
+          {
+            "name": "猪八戒",
+            "id": "5111"
+          }
+        ],
+        "lineupKey": "8|1331|1441|1731|1751|1991|5021|5091|5111",
+        "appearanceRate": 0.25,
+        "avgPlacement": 6.0,
+        "similarity": 0.8,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 0.0
+      }
+    ],
+    "heroEquipment": [
+      {
+        "avgLevel": 714.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.5,
+        "count": 4,
+        "heroId": "1331",
+        "averageItemCount": 3.0,
+        "top3Rate": 0.5,
+        "mvpRate": 1.0,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.25,
+            "itemIds": [
+              "641015",
+              "643205",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "日渊",
+              "寒霜侵袭",
+              "炽热支配者"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.25,
+            "itemIds": [
+              "641015",
+              "643303",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "日渊",
+              "末世",
+              "炽热支配者"
+            ],
+            "top3Rate": 0.0
+          },
+          {
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.25,
+            "itemIds": [
+              "641015",
+              "643803",
+              "810250"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "日渊",
+              "炽热支配者",
+              "碎星锤"
+            ],
+            "top3Rate": 0.0
+          },
+          {
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.25,
+            "itemIds": [
+              "643302",
+              "643803",
+              "810222"
+            ],
+            "count": 1,
+            "firstRate": 1.0,
+            "itemNames": [
+              "破晓",
+              "炽热支配者",
+              "逐日之弓"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "狄仁杰",
+        "firstRate": 0.25,
+        "items": [
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 3.5,
+            "appearanceRate": 1.0,
+            "count": 4,
+            "firstRate": 0.25,
+            "top3Rate": 0.5
+          },
+          {
+            "itemId": "641015",
+            "itemName": "日渊",
+            "avgPlacement": 4.3333,
+            "appearanceRate": 0.75,
+            "count": 3,
+            "firstRate": 0.0,
+            "top3Rate": 0.3333
+          },
+          {
+            "itemId": "643205",
+            "itemName": "寒霜侵袭",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643302",
+            "itemName": "破晓",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643303",
+            "itemName": "末世",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "810222",
+            "itemName": "逐日之弓",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810250",
+            "itemName": "碎星锤",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 516.25,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.5,
+        "count": 4,
+        "heroId": "1441",
+        "averageItemCount": 0.25,
+        "top3Rate": 0.5,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "程咬金",
+        "firstRate": 0.25,
+        "items": [
+          {
+            "itemId": "643403",
+            "itemName": "破茧之衣",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 456.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.5,
+        "count": 4,
+        "heroId": "1731",
+        "averageItemCount": 0.5,
+        "top3Rate": 0.5,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "李元芳",
+        "firstRate": 0.25,
+        "items": [
+          {
+            "itemId": "641015",
+            "itemName": "日渊",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643205",
+            "itemName": "寒霜侵袭",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 715.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.5,
+        "count": 4,
+        "heroId": "5021",
+        "averageItemCount": 1.25,
+        "top3Rate": 0.5,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.25,
+            "itemIds": [
+              "643304",
+              "643701",
+              "810098"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "铸梦·逐风",
+              "征服之剑",
+              "暗影战斧"
+            ],
+            "top3Rate": 0.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "裴擒虎",
+        "firstRate": 0.25,
+        "items": [
+          {
+            "itemId": "643104",
+            "itemName": "制裁之剑",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643304",
+            "itemName": "铸梦·逐风",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643701",
+            "itemName": "征服之剑",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810098",
+            "itemName": "暗影战斧",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 427.75,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.5,
+        "count": 4,
+        "heroId": "5091",
+        "averageItemCount": 0.25,
+        "top3Rate": 0.5,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "盾山",
+        "firstRate": 0.25,
+        "items": [
+          {
+            "itemId": "643403",
+            "itemName": "破茧之衣",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 110.3333,
+        "appearanceRate": 0.75,
+        "avgPlacement": 4.3333,
+        "count": 3,
+        "heroId": "1751",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.3333,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.3333,
+        "heroName": "钟馗",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 491.6667,
+        "appearanceRate": 0.75,
+        "avgPlacement": 4.3333,
+        "count": 3,
+        "heroId": "1991",
+        "averageItemCount": 1.6667,
+        "top3Rate": 0.3333,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "itemIds": [
+              "643403",
+              "643803",
+              "810096"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "破茧之衣",
+              "炽热支配者",
+              "夺魂刃"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "公孙离",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643205",
+            "itemName": "寒霜侵袭",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643403",
+            "itemName": "破茧之衣",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "644118",
+            "itemName": "套娃枪",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "810096",
+            "itemName": "夺魂刃",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 458.3333,
+        "appearanceRate": 0.75,
+        "avgPlacement": 2.6667,
+        "count": 3,
+        "heroId": "5051",
+        "averageItemCount": 2.0,
+        "top3Rate": 0.6667,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "itemIds": [
+              "643402",
+              "643403",
+              "643603"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "法源之杯",
+              "破茧之衣",
+              "近卫荣耀"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "瑶",
+        "firstRate": 0.3333,
+        "items": [
+          {
+            "itemId": "643403",
+            "itemName": "破茧之衣",
+            "avgPlacement": 2.6667,
+            "appearanceRate": 1.0,
+            "count": 3,
+            "firstRate": 0.3333,
+            "top3Rate": 0.6667
+          },
+          {
+            "itemId": "643603",
+            "itemName": "近卫荣耀",
+            "avgPlacement": 3.5,
+            "appearanceRate": 0.6667,
+            "count": 2,
+            "firstRate": 0.0,
+            "top3Rate": 0.5
+          },
+          {
+            "itemId": "643402",
+            "itemName": "法源之杯",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 448.0,
+        "appearanceRate": 0.75,
+        "avgPlacement": 3.6667,
+        "count": 3,
+        "heroId": "5111",
+        "averageItemCount": 0.3333,
+        "top3Rate": 0.3333,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.6667,
+        "heroName": "猪八戒",
+        "firstRate": 0.3333,
+        "items": [
+          {
+            "itemId": "643403",
+            "itemName": "破茧之衣",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 485.5,
+        "appearanceRate": 0.5,
+        "avgPlacement": 2.5,
+        "count": 2,
+        "heroId": "1351",
+        "averageItemCount": 2.0,
+        "top3Rate": 0.5,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "项羽",
+        "firstRate": 0.5,
+        "items": [
+          {
+            "itemId": "643501",
+            "itemName": "霸者重铠",
+            "avgPlacement": 2.5,
+            "appearanceRate": 1.0,
+            "count": 2,
+            "firstRate": 0.5,
+            "top3Rate": 0.5
+          },
+          {
+            "itemId": "643502",
+            "itemName": "不死鸟之眼",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.5,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643602",
+            "itemName": "极寒风暴",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.5,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 714.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 1.0,
+        "itemIds": [
+          "641015",
+          "643205",
+          "643803"
+        ],
+        "count": 4,
+        "heroId": "1331",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "日渊",
+          "寒霜侵袭",
+          "炽热支配者"
+        ]
+      },
+      {
+        "avgLevel": 516.25,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "643403"
+        ],
+        "count": 4,
+        "heroId": "1441",
+        "awakenedRate": 1.0,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "破茧之衣"
+        ]
+      },
+      {
+        "avgLevel": 427.75,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "643403"
+        ],
+        "count": 4,
+        "heroId": "5091",
+        "awakenedRate": 1.0,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "破茧之衣"
+        ]
+      },
+      {
+        "avgLevel": 456.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 4,
+        "heroId": "1731",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 715.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.25,
+        "itemIds": [],
+        "count": 4,
+        "heroId": "5021",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 110.3333,
+        "recommendationCount": 0,
+        "appearanceRate": 0.75,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 3,
+        "heroId": "1751",
+        "awakenedRate": 0.3333,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 491.6667,
+        "recommendationCount": 0,
+        "appearanceRate": 0.75,
+        "threeItemRate": 0.3333,
+        "itemIds": [],
+        "count": 3,
+        "heroId": "1991",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 458.3333,
+        "recommendationCount": 0,
+        "appearanceRate": 0.75,
+        "threeItemRate": 0.3333,
+        "itemIds": [],
+        "count": 3,
+        "heroId": "5051",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 448.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.75,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 3,
+        "heroId": "5111",
+        "awakenedRate": 0.6667,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 485.5,
+        "recommendationCount": 0,
+        "appearanceRate": 0.5,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 2,
+        "heroId": "1351",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      }
+    ],
+    "lookupKey": "10|1331|1351|1441|1731|1751|1991|5021|5051|5091|5111",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "151"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

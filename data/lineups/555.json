@@ -1,0 +1,545 @@
+{
+  "detail": {
+    "lineupKey": "5|1441|1541|1731|1991|5091",
+    "heroes": [
+      {
+        "name": "程咬金",
+        "id": "1441"
+      },
+      {
+        "name": "花木兰",
+        "id": "1541"
+      },
+      {
+        "name": "李元芳",
+        "id": "1731"
+      },
+      {
+        "name": "公孙离",
+        "id": "1991"
+      },
+      {
+        "name": "盾山",
+        "id": "5091"
+      }
+    ],
+    "count": 5,
+    "appearanceRate": 0.0253,
+    "avgPlacement": 4.6,
+    "firstRate": 0.0,
+    "top3Rate": 0.2,
+    "variants": [
+      {
+        "addedHeroes": [
+          {
+            "id": "1931"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "程咬金",
+            "id": "1441"
+          },
+          {
+            "name": "花木兰",
+            "id": "1541"
+          },
+          {
+            "name": "李元芳",
+            "id": "1731"
+          },
+          {
+            "name": "铠",
+            "id": "1931"
+          },
+          {
+            "name": "公孙离",
+            "id": "1991"
+          },
+          {
+            "name": "盾山",
+            "id": "5091"
+          }
+        ],
+        "lineupKey": "6|1441|1541|1731|1931|1991|5091",
+        "appearanceRate": 0.2,
+        "avgPlacement": 5.0,
+        "similarity": 0.8333,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 0.0
+      },
+      {
+        "addedHeroes": [
+          {
+            "id": "1941"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "程咬金",
+            "id": "1441"
+          },
+          {
+            "name": "花木兰",
+            "id": "1541"
+          },
+          {
+            "name": "李元芳",
+            "id": "1731"
+          },
+          {
+            "name": "苏烈",
+            "id": "1941"
+          },
+          {
+            "name": "公孙离",
+            "id": "1991"
+          },
+          {
+            "name": "盾山",
+            "id": "5091"
+          }
+        ],
+        "lineupKey": "6|1441|1541|1731|1941|1991|5091",
+        "appearanceRate": 0.2,
+        "avgPlacement": 5.0,
+        "similarity": 0.8333,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 0.0
+      },
+      {
+        "addedHeroes": [
+          {
+            "id": "1941"
+          },
+          {
+            "id": "5211"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "程咬金",
+            "id": "1441"
+          },
+          {
+            "name": "花木兰",
+            "id": "1541"
+          },
+          {
+            "name": "李元芳",
+            "id": "1731"
+          },
+          {
+            "name": "苏烈",
+            "id": "1941"
+          },
+          {
+            "name": "公孙离",
+            "id": "1991"
+          },
+          {
+            "name": "盾山",
+            "id": "5091"
+          },
+          {
+            "name": "海月",
+            "id": "5211"
+          }
+        ],
+        "lineupKey": "7|1441|1541|1731|1941|1991|5091|5211",
+        "appearanceRate": 0.2,
+        "avgPlacement": 3.0,
+        "similarity": 0.7143,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 1.0
+      }
+    ],
+    "heroEquipment": [
+      {
+        "avgLevel": 17.6,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.6,
+        "count": 5,
+        "heroId": "1441",
+        "averageItemCount": 0.2,
+        "top3Rate": 0.2,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.4,
+        "heroName": "程咬金",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643502",
+            "itemName": "不死鸟之眼",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 10.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.6,
+        "count": 5,
+        "heroId": "1541",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.2,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "花木兰",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 132.4,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.6,
+        "count": 5,
+        "heroId": "1731",
+        "averageItemCount": 0.6,
+        "top3Rate": 0.2,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "李元芳",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643402",
+            "itemName": "法源之杯",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 161.6,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.6,
+        "count": 5,
+        "heroId": "1991",
+        "averageItemCount": 1.6,
+        "top3Rate": 0.2,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.2,
+            "itemIds": [
+              "641015",
+              "643803",
+              "644118"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "日渊",
+              "炽热支配者",
+              "套娃枪"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 0.8,
+        "heroName": "公孙离",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "641015",
+            "itemName": "日渊",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.4,
+            "count": 2,
+            "firstRate": 0.0,
+            "top3Rate": 0.5
+          },
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.4,
+            "count": 2,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.4,
+            "count": 2,
+            "firstRate": 0.0,
+            "top3Rate": 0.5
+          },
+          {
+            "itemId": "643304",
+            "itemName": "铸梦·逐风",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "644118",
+            "itemName": "套娃枪",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 5.4,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.6,
+        "count": 5,
+        "heroId": "5091",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.2,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "盾山",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 19.0,
+        "appearanceRate": 0.4,
+        "avgPlacement": 4.0,
+        "count": 2,
+        "heroId": "1941",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.5,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "苏烈",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 7.0,
+        "appearanceRate": 0.2,
+        "avgPlacement": 5.0,
+        "count": 1,
+        "heroId": "1931",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "铠",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 1.0,
+        "appearanceRate": 0.2,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "5211",
+        "averageItemCount": 0.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "海月",
+        "firstRate": 0.0,
+        "items": []
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 161.6,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.2,
+        "itemIds": [
+          "641015",
+          "643803",
+          "644118"
+        ],
+        "count": 5,
+        "heroId": "1991",
+        "awakenedRate": 0.8,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "日渊",
+          "炽热支配者",
+          "套娃枪"
+        ]
+      },
+      {
+        "avgLevel": 17.6,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "643502"
+        ],
+        "count": 5,
+        "heroId": "1441",
+        "awakenedRate": 0.4,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "不死鸟之眼"
+        ]
+      },
+      {
+        "avgLevel": 132.4,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "643803"
+        ],
+        "count": 5,
+        "heroId": "1731",
+        "awakenedRate": 1.0,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "炽热支配者"
+        ]
+      },
+      {
+        "avgLevel": 10.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 5,
+        "heroId": "1541",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 5.4,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 5,
+        "heroId": "5091",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 19.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.4,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 2,
+        "heroId": "1941",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 7.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.2,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1931",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 1.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.2,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "5211",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      }
+    ],
+    "lookupKey": "5|1441|1541|1731|1991|5091",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "150"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

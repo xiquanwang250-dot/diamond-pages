@@ -1,0 +1,142 @@
+{
+  "detail": {
+    "lineupKey": "1|5021",
+    "heroes": [
+      {
+        "name": "裴擒虎",
+        "id": "5021"
+      }
+    ],
+    "count": 3,
+    "appearanceRate": 0.0298,
+    "avgPlacement": 3.6667,
+    "firstRate": 0.0,
+    "top3Rate": 0.6667,
+    "variants": [],
+    "heroEquipment": [
+      {
+        "avgLevel": 333.6667,
+        "appearanceRate": 1.0,
+        "avgPlacement": 3.6667,
+        "count": 3,
+        "heroId": "5021",
+        "averageItemCount": 1.0,
+        "top3Rate": 0.6667,
+        "mvpRate": 0.3333,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "itemIds": [
+              "641002",
+              "641021",
+              "810250"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "百锻刀",
+              "青莲剑谱",
+              "碎星锤"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 0.3333,
+        "heroName": "裴擒虎",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "641002",
+            "itemName": "百锻刀",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "641021",
+            "itemName": "青莲剑谱",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810250",
+            "itemName": "碎星锤",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 333.6667,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.3333,
+        "itemIds": [
+          "641002",
+          "641021",
+          "810250"
+        ],
+        "count": 3,
+        "heroId": "5021",
+        "awakenedRate": 0.3333,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "百锻刀",
+          "青莲剑谱",
+          "碎星锤"
+        ]
+      }
+    ],
+    "lookupKey": "1|5021",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "137"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "detail": {
+    "lineupKey": "2|1311|5221",
+    "heroes": [
+      {
+        "name": "李白",
+        "id": "1311"
+      },
+      {
+        "name": "曜",
+        "id": "5221"
+      }
+    ],
+    "count": 2,
+    "appearanceRate": 0.0196,
+    "avgPlacement": 5.0,
+    "firstRate": 0.0,
+    "top3Rate": 0.0,
+    "variants": [],
+    "heroEquipment": [
+      {
+        "avgLevel": 506.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 5.0,
+        "count": 2,
+        "heroId": "1311",
+        "averageItemCount": 2.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.5,
+        "builds": [
+          {
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.5,
+            "itemIds": [
+              "641010",
+              "643103",
+              "643703"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "凝渊",
+              "无尽巨剑",
+              "名刀·司命"
+            ],
+            "top3Rate": 0.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "李白",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 5.0,
+            "appearanceRate": 1.0,
+            "count": 2,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "641010",
+            "itemName": "凝渊",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.5,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643103",
+            "itemName": "无尽巨剑",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.5,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 506.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 5.0,
+        "count": 2,
+        "heroId": "5221",
+        "averageItemCount": 2.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.5,
+        "builds": [
+          {
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.5,
+            "itemIds": [
+              "643103",
+              "643701",
+              "810098"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "无尽巨剑",
+              "征服之剑",
+              "暗影战斧"
+            ],
+            "top3Rate": 0.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "曜",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643103",
+            "itemName": "无尽巨剑",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.5,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643701",
+            "itemName": "征服之剑",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.5,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.5,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "810098",
+            "itemName": "暗影战斧",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.5,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 506.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.5,
+        "itemIds": [
+          "641010",
+          "643103",
+          "643703"
+        ],
+        "count": 2,
+        "heroId": "1311",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "凝渊",
+          "无尽巨剑",
+          "名刀·司命"
+        ]
+      },
+      {
+        "avgLevel": 506.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.5,
+        "itemIds": [
+          "643103",
+          "643701",
+          "810098"
+        ],
+        "count": 2,
+        "heroId": "5221",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "无尽巨剑",
+          "征服之剑",
+          "暗影战斧"
+        ]
+      }
+    ],
+    "lookupKey": "2|1311|5221",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "148"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

@@ -1,197 +1,2603 @@
 {
   "detail": {
-    "lineupKey": "8|1101|1121|1131|1201|1211|1391|5231|5241",
-    "lookupKey": "8|1101|1121|1131|1201|1211|1391|5231|5241",
+    "lineupKey": "5|1421|1461|1831|3551|5631",
+    "heroes": [
+      {
+        "name": "安琪拉",
+        "id": "1421"
+      },
+      {
+        "name": "露娜",
+        "id": "1461"
+      },
+      {
+        "name": "雅典娜",
+        "id": "1831"
+      },
+      {
+        "name": "艾琳",
+        "id": "3551"
+      },
+      {
+        "name": "海诺",
+        "id": "5631"
+      }
+    ],
+    "count": 17,
+    "appearanceRate": 0.0248,
+    "avgPlacement": 2.5294,
+    "firstRate": 0.2941,
+    "top3Rate": 0.7647,
+    "variants": [
+      {
+        "addedHeroes": [
+          {
+            "id": "5141"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "安琪拉",
+            "id": "1421"
+          },
+          {
+            "name": "露娜",
+            "id": "1461"
+          },
+          {
+            "name": "雅典娜",
+            "id": "1831"
+          },
+          {
+            "name": "艾琳",
+            "id": "3551"
+          },
+          {
+            "name": "亚连",
+            "id": "5141"
+          },
+          {
+            "name": "海诺",
+            "id": "5631"
+          }
+        ],
+        "lineupKey": "6|1421|1461|1831|3551|5141|5631",
+        "appearanceRate": 0.1765,
+        "avgPlacement": 3.0,
+        "similarity": 0.8333,
+        "count": 3,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 0.6667
+      },
+      {
+        "addedHeroes": [
+          {
+            "id": "5211"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "安琪拉",
+            "id": "1421"
+          },
+          {
+            "name": "露娜",
+            "id": "1461"
+          },
+          {
+            "name": "雅典娜",
+            "id": "1831"
+          },
+          {
+            "name": "艾琳",
+            "id": "3551"
+          },
+          {
+            "name": "海月",
+            "id": "5211"
+          },
+          {
+            "name": "海诺",
+            "id": "5631"
+          }
+        ],
+        "lineupKey": "6|1421|1461|1831|3551|5211|5631",
+        "appearanceRate": 0.1765,
+        "avgPlacement": 1.6667,
+        "similarity": 0.8333,
+        "count": 3,
+        "lineupCode": "",
+        "firstRate": 0.6667,
+        "top3Rate": 1.0
+      },
+      {
+        "addedHeroes": [],
+        "removedHeroes": [
+          {
+            "id": "3551"
+          }
+        ],
+        "heroes": [
+          {
+            "name": "安琪拉",
+            "id": "1421"
+          },
+          {
+            "name": "露娜",
+            "id": "1461"
+          },
+          {
+            "name": "雅典娜",
+            "id": "1831"
+          },
+          {
+            "name": "海诺",
+            "id": "5631"
+          }
+        ],
+        "lineupKey": "4|1421|1461|1831|5631",
+        "appearanceRate": 0.1176,
+        "avgPlacement": 2.5,
+        "similarity": 0.8,
+        "count": 2,
+        "lineupCode": "",
+        "firstRate": 0.5,
+        "top3Rate": 0.5
+      },
+      {
+        "addedHeroes": [],
+        "removedHeroes": [
+          {
+            "id": "1461"
+          }
+        ],
+        "heroes": [
+          {
+            "name": "安琪拉",
+            "id": "1421"
+          },
+          {
+            "name": "雅典娜",
+            "id": "1831"
+          },
+          {
+            "name": "艾琳",
+            "id": "3551"
+          },
+          {
+            "name": "海诺",
+            "id": "5631"
+          }
+        ],
+        "lineupKey": "4|1421|1831|3551|5631",
+        "appearanceRate": 0.0588,
+        "avgPlacement": 3.0,
+        "similarity": 0.8,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 1.0
+      },
+      {
+        "addedHeroes": [
+          {
+            "id": "1661"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "安琪拉",
+            "id": "1421"
+          },
+          {
+            "name": "露娜",
+            "id": "1461"
+          },
+          {
+            "name": "亚瑟",
+            "id": "1661"
+          },
+          {
+            "name": "雅典娜",
+            "id": "1831"
+          },
+          {
+            "name": "艾琳",
+            "id": "3551"
+          },
+          {
+            "name": "海诺",
+            "id": "5631"
+          }
+        ],
+        "lineupKey": "6|1421|1461|1661|1831|3551|5631",
+        "appearanceRate": 0.0588,
+        "avgPlacement": 2.0,
+        "similarity": 0.8333,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 1.0
+      },
+      {
+        "addedHeroes": [
+          {
+            "id": "5031"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "安琪拉",
+            "id": "1421"
+          },
+          {
+            "name": "露娜",
+            "id": "1461"
+          },
+          {
+            "name": "雅典娜",
+            "id": "1831"
+          },
+          {
+            "name": "艾琳",
+            "id": "3551"
+          },
+          {
+            "name": "狂铁",
+            "id": "5031"
+          },
+          {
+            "name": "海诺",
+            "id": "5631"
+          }
+        ],
+        "lineupKey": "6|1421|1461|1831|3551|5031|5631",
+        "appearanceRate": 0.0588,
+        "avgPlacement": 1.0,
+        "similarity": 0.8333,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 1.0,
+        "top3Rate": 1.0
+      },
+      {
+        "addedHeroes": [
+          {
+            "id": "1361"
+          },
+          {
+            "id": "1501"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "武则天",
+            "id": "1361"
+          },
+          {
+            "name": "安琪拉",
+            "id": "1421"
+          },
+          {
+            "name": "露娜",
+            "id": "1461"
+          },
+          {
+            "name": "韩信",
+            "id": "1501"
+          },
+          {
+            "name": "雅典娜",
+            "id": "1831"
+          },
+          {
+            "name": "艾琳",
+            "id": "3551"
+          },
+          {
+            "name": "海诺",
+            "id": "5631"
+          }
+        ],
+        "lineupKey": "7|1361|1421|1461|1501|1831|3551|5631",
+        "appearanceRate": 0.0588,
+        "avgPlacement": 3.0,
+        "similarity": 0.7143,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 1.0
+      },
+      {
+        "addedHeroes": [
+          {
+            "id": "5041"
+          },
+          {
+            "id": "5051"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "安琪拉",
+            "id": "1421"
+          },
+          {
+            "name": "露娜",
+            "id": "1461"
+          },
+          {
+            "name": "雅典娜",
+            "id": "1831"
+          },
+          {
+            "name": "艾琳",
+            "id": "3551"
+          },
+          {
+            "name": "米莱狄",
+            "id": "5041"
+          },
+          {
+            "name": "瑶",
+            "id": "5051"
+          },
+          {
+            "name": "海诺",
+            "id": "5631"
+          }
+        ],
+        "lineupKey": "7|1421|1461|1831|3551|5041|5051|5631",
+        "appearanceRate": 0.0588,
+        "avgPlacement": 2.0,
+        "similarity": 0.7143,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 1.0
+      }
+    ],
+    "heroEquipment": [
+      {
+        "avgLevel": 952.2941,
+        "appearanceRate": 1.0,
+        "avgPlacement": 2.5294,
+        "count": 17,
+        "heroId": "1421",
+        "averageItemCount": 2.1765,
+        "top3Rate": 0.7647,
+        "mvpRate": 0.2941,
+        "builds": [
+          {
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "41124",
+              "643402",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "星源装甲",
+              "法源之杯",
+              "炽热支配者"
+            ],
+            "top3Rate": 0.0
+          },
+          {
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "41125",
+              "641004",
+              "643402"
+            ],
+            "count": 1,
+            "firstRate": 1.0,
+            "itemNames": [
+              "星源狩枪",
+              "分身镜",
+              "法源之杯"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "41125",
+              "643402",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "星源狩枪",
+              "法源之杯",
+              "炽热支配者"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643105",
+              "643202",
+              "643402"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "纯净苍穹",
+              "虚无法杖",
+              "法源之杯"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643105",
+              "643703",
+              "643802"
+            ],
+            "count": 1,
+            "firstRate": 1.0,
+            "itemNames": [
+              "纯净苍穹",
+              "名刀·司命",
+              "贤者之书"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643105",
+              "643802",
+              "810077"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "纯净苍穹",
+              "贤者之书",
+              "符文大剑"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643202",
+              "643803",
+              "810077"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "虚无法杖",
+              "炽热支配者",
+              "符文大剑"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643207",
+              "643504",
+              "643603"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "金色圣剑",
+              "红莲炎甲",
+              "近卫荣耀"
+            ],
+            "top3Rate": 0.0
+          },
+          {
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643703",
+              "643803",
+              "810077"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "名刀·司命",
+              "炽热支配者",
+              "符文大剑"
+            ],
+            "top3Rate": 0.0
+          },
+          {
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643705",
+              "643802",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "魔律之刃",
+              "贤者之书",
+              "炽热支配者"
+            ],
+            "top3Rate": 0.0
+          },
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643801",
+              "643803",
+              "644113"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "噬神之书",
+              "炽热支配者",
+              "驱雷"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 0.9412,
+        "heroName": "安琪拉",
+        "firstRate": 0.2941,
+        "items": [
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 3.5,
+            "appearanceRate": 0.3529,
+            "count": 6,
+            "firstRate": 0.0,
+            "top3Rate": 0.5
+          },
+          {
+            "itemId": "643402",
+            "itemName": "法源之杯",
+            "avgPlacement": 2.2,
+            "appearanceRate": 0.2941,
+            "count": 5,
+            "firstRate": 0.4,
+            "top3Rate": 0.8
+          },
+          {
+            "itemId": "643105",
+            "itemName": "纯净苍穹",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.1765,
+            "count": 3,
+            "firstRate": 0.3333,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.1765,
+            "count": 3,
+            "firstRate": 0.6667,
+            "top3Rate": 0.6667
+          },
+          {
+            "itemId": "643802",
+            "itemName": "贤者之书",
+            "avgPlacement": 2.6667,
+            "appearanceRate": 0.1765,
+            "count": 3,
+            "firstRate": 0.3333,
+            "top3Rate": 0.6667
+          },
+          {
+            "itemId": "810077",
+            "itemName": "符文大剑",
+            "avgPlacement": 3.3333,
+            "appearanceRate": 0.1765,
+            "count": 3,
+            "firstRate": 0.0,
+            "top3Rate": 0.6667
+          },
+          {
+            "itemId": "41125",
+            "itemName": "星源狩枪",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.1176,
+            "count": 2,
+            "firstRate": 0.5,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643202",
+            "itemName": "虚无法杖",
+            "avgPlacement": 2.5,
+            "appearanceRate": 0.1176,
+            "count": 2,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "41124",
+            "itemName": "星源装甲",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "641004",
+            "itemName": "分身镜",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643207",
+            "itemName": "金色圣剑",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643501",
+            "itemName": "霸者重铠",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643504",
+            "itemName": "红莲炎甲",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643603",
+            "itemName": "近卫荣耀",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643705",
+            "itemName": "魔律之刃",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643801",
+            "itemName": "噬神之书",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "644113",
+            "itemName": "驱雷",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "644116",
+            "itemName": "机器头",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 917.5882,
+        "appearanceRate": 1.0,
+        "avgPlacement": 2.5294,
+        "count": 17,
+        "heroId": "1831",
+        "averageItemCount": 2.0588,
+        "top3Rate": 0.7647,
+        "mvpRate": 0.0588,
+        "builds": [
+          {
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "641006",
+              "643503",
+              "643603"
+            ],
+            "count": 1,
+            "firstRate": 1.0,
+            "itemNames": [
+              "鼓舞之戒",
+              "魔女斗篷",
+              "近卫荣耀"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643404",
+              "643501",
+              "643604"
+            ],
+            "count": 1,
+            "firstRate": 1.0,
+            "itemNames": [
+              "聚灵水晶",
+              "霸者重铠",
+              "反伤重甲"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643404",
+              "643501",
+              "643804"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "聚灵水晶",
+              "霸者重铠",
+              "生命魔典"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643404",
+              "643504",
+              "810253"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "聚灵水晶",
+              "红莲炎甲",
+              "近卫·星泉"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643502",
+              "643504",
+              "643602"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "不死鸟之眼",
+              "红莲炎甲",
+              "极寒风暴"
+            ],
+            "top3Rate": 0.0
+          },
+          {
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643502",
+              "643504",
+              "810253"
+            ],
+            "count": 1,
+            "firstRate": 1.0,
+            "itemNames": [
+              "不死鸟之眼",
+              "红莲炎甲",
+              "近卫·星泉"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643502",
+              "643602",
+              "643603"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "不死鸟之眼",
+              "极寒风暴",
+              "近卫荣耀"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643502",
+              "643604",
+              "644109"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "不死鸟之眼",
+              "反伤重甲",
+              "灵泉项链"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643502",
+              "643604",
+              "810253"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "不死鸟之眼",
+              "反伤重甲",
+              "近卫·星泉"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "雅典娜",
+        "firstRate": 0.2941,
+        "items": [
+          {
+            "itemId": "643502",
+            "itemName": "不死鸟之眼",
+            "avgPlacement": 2.7143,
+            "appearanceRate": 0.4118,
+            "count": 7,
+            "firstRate": 0.2857,
+            "top3Rate": 0.7143
+          },
+          {
+            "itemId": "643504",
+            "itemName": "红莲炎甲",
+            "avgPlacement": 2.5,
+            "appearanceRate": 0.2353,
+            "count": 4,
+            "firstRate": 0.5,
+            "top3Rate": 0.75
+          },
+          {
+            "itemId": "643602",
+            "itemName": "极寒风暴",
+            "avgPlacement": 3.25,
+            "appearanceRate": 0.2353,
+            "count": 4,
+            "firstRate": 0.0,
+            "top3Rate": 0.75
+          },
+          {
+            "itemId": "810253",
+            "itemName": "近卫·星泉",
+            "avgPlacement": 2.5,
+            "appearanceRate": 0.2353,
+            "count": 4,
+            "firstRate": 0.25,
+            "top3Rate": 0.75
+          },
+          {
+            "itemId": "643404",
+            "itemName": "聚灵水晶",
+            "avgPlacement": 2.3333,
+            "appearanceRate": 0.1765,
+            "count": 3,
+            "firstRate": 0.3333,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643501",
+            "itemName": "霸者重铠",
+            "avgPlacement": 2.6667,
+            "appearanceRate": 0.1765,
+            "count": 3,
+            "firstRate": 0.3333,
+            "top3Rate": 0.6667
+          },
+          {
+            "itemId": "643604",
+            "itemName": "反伤重甲",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.1765,
+            "count": 3,
+            "firstRate": 0.3333,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643603",
+            "itemName": "近卫荣耀",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.1176,
+            "count": 2,
+            "firstRate": 0.5,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "641006",
+            "itemName": "鼓舞之戒",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643503",
+            "itemName": "魔女斗篷",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643802",
+            "itemName": "贤者之书",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643804",
+            "itemName": "生命魔典",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "644109",
+            "itemName": "灵泉项链",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 919.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 2.5294,
+        "count": 17,
+        "heroId": "5631",
+        "averageItemCount": 2.4706,
+        "top3Rate": 0.7647,
+        "mvpRate": 0.1765,
+        "builds": [
+          {
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "41126",
+              "643402",
+              "643801"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "星源星徽",
+              "法源之杯",
+              "噬神之书"
+            ],
+            "top3Rate": 0.0
+          },
+          {
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "641006",
+              "643105",
+              "643402"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "鼓舞之戒",
+              "纯净苍穹",
+              "法源之杯"
+            ],
+            "top3Rate": 0.0
+          },
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643105",
+              "643402",
+              "643705"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "纯净苍穹",
+              "法源之杯",
+              "魔律之刃"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643105",
+              "643703",
+              "643802"
+            ],
+            "count": 1,
+            "firstRate": 1.0,
+            "itemNames": [
+              "纯净苍穹",
+              "名刀·司命",
+              "贤者之书"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643202",
+              "643402",
+              "643802"
+            ],
+            "count": 1,
+            "firstRate": 1.0,
+            "itemNames": [
+              "虚无法杖",
+              "法源之杯",
+              "贤者之书"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643402",
+              "643803",
+              "644105"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "法源之杯",
+              "炽热支配者",
+              "护命灵珠"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643403",
+              "643603",
+              "810097"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "破茧之衣",
+              "近卫荣耀",
+              "极影·形昭"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643705",
+              "643802",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "魔律之刃",
+              "贤者之书",
+              "炽热支配者"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643705",
+              "643802",
+              "810251"
+            ],
+            "count": 1,
+            "firstRate": 1.0,
+            "itemNames": [
+              "魔律之刃",
+              "贤者之书",
+              "日暮之流"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 0.9412,
+        "heroName": "海诺",
+        "firstRate": 0.2941,
+        "items": [
+          {
+            "itemId": "643402",
+            "itemName": "法源之杯",
+            "avgPlacement": 2.875,
+            "appearanceRate": 0.4706,
+            "count": 8,
+            "firstRate": 0.125,
+            "top3Rate": 0.75
+          },
+          {
+            "itemId": "643802",
+            "itemName": "贤者之书",
+            "avgPlacement": 1.4,
+            "appearanceRate": 0.2941,
+            "count": 5,
+            "firstRate": 0.6,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643105",
+            "itemName": "纯净苍穹",
+            "avgPlacement": 2.25,
+            "appearanceRate": 0.2353,
+            "count": 4,
+            "firstRate": 0.5,
+            "top3Rate": 0.75
+          },
+          {
+            "itemId": "643202",
+            "itemName": "虚无法杖",
+            "avgPlacement": 2.75,
+            "appearanceRate": 0.2353,
+            "count": 4,
+            "firstRate": 0.25,
+            "top3Rate": 0.5
+          },
+          {
+            "itemId": "643705",
+            "itemName": "魔律之刃",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.2353,
+            "count": 4,
+            "firstRate": 0.25,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 2.5,
+            "appearanceRate": 0.2353,
+            "count": 4,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643403",
+            "itemName": "破茧之衣",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.1176,
+            "count": 2,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.1176,
+            "count": 2,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643801",
+            "itemName": "噬神之书",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.1176,
+            "count": 2,
+            "firstRate": 0.0,
+            "top3Rate": 0.5
+          },
+          {
+            "itemId": "41126",
+            "itemName": "星源星徽",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "641006",
+            "itemName": "鼓舞之戒",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643208",
+            "itemName": "自然法杖",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643603",
+            "itemName": "近卫荣耀",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "644105",
+            "itemName": "护命灵珠",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810097",
+            "itemName": "极影·形昭",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810251",
+            "itemName": "日暮之流",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 930.3125,
+        "appearanceRate": 0.9412,
+        "avgPlacement": 2.5,
+        "count": 16,
+        "heroId": "1461",
+        "averageItemCount": 2.75,
+        "top3Rate": 0.75,
+        "mvpRate": 0.25,
+        "builds": [
+          {
+            "avgPlacement": 2.5,
+            "appearanceRate": 0.125,
+            "itemIds": [
+              "643105",
+              "643402",
+              "643705"
+            ],
+            "count": 2,
+            "firstRate": 0.5,
+            "itemNames": [
+              "纯净苍穹",
+              "法源之杯",
+              "魔律之刃"
+            ],
+            "top3Rate": 0.5
+          },
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0625,
+            "itemIds": [
+              "643202",
+              "643207",
+              "644108"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "虚无法杖",
+              "金色圣剑",
+              "根源之力"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0625,
+            "itemIds": [
+              "643202",
+              "643402",
+              "643802"
+            ],
+            "count": 1,
+            "firstRate": 1.0,
+            "itemNames": [
+              "虚无法杖",
+              "法源之杯",
+              "贤者之书"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.0625,
+            "itemIds": [
+              "643402",
+              "643705",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "法源之杯",
+              "魔律之刃",
+              "炽热支配者"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.0625,
+            "itemIds": [
+              "643402",
+              "644116",
+              "810074"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "法源之杯",
+              "机器头",
+              "魔道之石"
+            ],
+            "top3Rate": 0.0
+          },
+          {
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.0625,
+            "itemIds": [
+              "643705",
+              "643802",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "魔律之刃",
+              "贤者之书",
+              "炽热支配者"
+            ],
+            "top3Rate": 0.0
+          },
+          {
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0625,
+            "itemIds": [
+              "643705",
+              "643802",
+              "810251"
+            ],
+            "count": 1,
+            "firstRate": 1.0,
+            "itemNames": [
+              "魔律之刃",
+              "贤者之书",
+              "日暮之流"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 0.9375,
+        "heroName": "露娜",
+        "firstRate": 0.3125,
+        "items": [
+          {
+            "itemId": "643402",
+            "itemName": "法源之杯",
+            "avgPlacement": 2.375,
+            "appearanceRate": 0.5,
+            "count": 8,
+            "firstRate": 0.375,
+            "top3Rate": 0.75
+          },
+          {
+            "itemId": "643705",
+            "itemName": "魔律之刃",
+            "avgPlacement": 2.4286,
+            "appearanceRate": 0.4375,
+            "count": 7,
+            "firstRate": 0.4286,
+            "top3Rate": 0.5714
+          },
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 2.4,
+            "appearanceRate": 0.3125,
+            "count": 5,
+            "firstRate": 0.2,
+            "top3Rate": 0.8
+          },
+          {
+            "itemId": "41128",
+            "itemName": "月影之力",
+            "avgPlacement": 1.75,
+            "appearanceRate": 0.25,
+            "count": 4,
+            "firstRate": 0.5,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643202",
+            "itemName": "虚无法杖",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.1875,
+            "count": 3,
+            "firstRate": 0.3333,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643802",
+            "itemName": "贤者之书",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.1875,
+            "count": 3,
+            "firstRate": 0.6667,
+            "top3Rate": 0.6667
+          },
+          {
+            "itemId": "643105",
+            "itemName": "纯净苍穹",
+            "avgPlacement": 2.5,
+            "appearanceRate": 0.125,
+            "count": 2,
+            "firstRate": 0.5,
+            "top3Rate": 0.5
+          },
+          {
+            "itemId": "643103",
+            "itemName": "无尽巨剑",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.0625,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643207",
+            "itemName": "金色圣剑",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0625,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643301",
+            "itemName": "影牙",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.0625,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643302",
+            "itemName": "破晓",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0625,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "644108",
+            "itemName": "根源之力",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0625,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "644116",
+            "itemName": "机器头",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.0625,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "644119",
+            "itemName": "磐石之心",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0625,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810074",
+            "itemName": "魔道之石",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.0625,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "810075",
+            "itemName": "砂之守卫",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0625,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810077",
+            "itemName": "符文大剑",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0625,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810097",
+            "itemName": "极影·形昭",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.0625,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "810251",
+            "itemName": "日暮之流",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0625,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 936.7333,
+        "appearanceRate": 0.8824,
+        "avgPlacement": 2.5333,
+        "count": 15,
+        "heroId": "3551",
+        "averageItemCount": 3.2,
+        "top3Rate": 0.8,
+        "mvpRate": 0.2667,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0667,
+            "itemIds": [
+              "41124",
+              "643207",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "星源装甲",
+              "金色圣剑",
+              "炽热支配者"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0667,
+            "itemIds": [
+              "641007",
+              "644119",
+              "810250"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "热血拳套",
+              "磐石之心",
+              "碎星锤"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0667,
+            "itemIds": [
+              "641015",
+              "643104",
+              "643105"
+            ],
+            "count": 1,
+            "firstRate": 1.0,
+            "itemNames": [
+              "日渊",
+              "制裁之剑",
+              "纯净苍穹"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.0667,
+            "itemIds": [
+              "641015",
+              "643301",
+              "643302"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "日渊",
+              "影牙",
+              "破晓"
+            ],
+            "top3Rate": 0.0
+          },
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0667,
+            "itemIds": [
+              "641015",
+              "643303",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "日渊",
+              "末世",
+              "炽热支配者"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0667,
+            "itemIds": [
+              "643104",
+              "643302",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "制裁之剑",
+              "破晓",
+              "炽热支配者"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.0667,
+            "itemIds": [
+              "643105",
+              "643302",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "纯净苍穹",
+              "破晓",
+              "炽热支配者"
+            ],
+            "top3Rate": 0.0
+          },
+          {
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.0667,
+            "itemIds": [
+              "643205",
+              "643302",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "寒霜侵袭",
+              "破晓",
+              "炽热支配者"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0667,
+            "itemIds": [
+              "643205",
+              "643803",
+              "644118"
+            ],
+            "count": 1,
+            "firstRate": 1.0,
+            "itemNames": [
+              "寒霜侵袭",
+              "炽热支配者",
+              "套娃枪"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0667,
+            "itemIds": [
+              "643207",
+              "643703",
+              "643803"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "金色圣剑",
+              "名刀·司命",
+              "炽热支配者"
+            ],
+            "top3Rate": 1.0
+          },
+          {
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.0667,
+            "itemIds": [
+              "643301",
+              "643302",
+              "643603"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "影牙",
+              "破晓",
+              "近卫荣耀"
+            ],
+            "top3Rate": 0.0
+          },
+          {
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.0667,
+            "itemIds": [
+              "643703",
+              "643803",
+              "810222"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "名刀·司命",
+              "炽热支配者",
+              "逐日之弓"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "艾琳",
+        "firstRate": 0.2667,
+        "items": [
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 2.4444,
+            "appearanceRate": 0.6,
+            "count": 9,
+            "firstRate": 0.2222,
+            "top3Rate": 0.8889
+          },
+          {
+            "itemId": "643302",
+            "itemName": "破晓",
+            "avgPlacement": 3.1667,
+            "appearanceRate": 0.4,
+            "count": 6,
+            "firstRate": 0.1667,
+            "top3Rate": 0.5
+          },
+          {
+            "itemId": "641015",
+            "itemName": "日渊",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.3333,
+            "count": 5,
+            "firstRate": 0.6,
+            "top3Rate": 0.8
+          },
+          {
+            "itemId": "643104",
+            "itemName": "制裁之剑",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.2,
+            "count": 3,
+            "firstRate": 0.3333,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643105",
+            "itemName": "纯净苍穹",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.2,
+            "count": 3,
+            "firstRate": 0.6667,
+            "top3Rate": 0.6667
+          },
+          {
+            "itemId": "643205",
+            "itemName": "寒霜侵袭",
+            "avgPlacement": 1.3333,
+            "appearanceRate": 0.2,
+            "count": 3,
+            "firstRate": 0.6667,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643207",
+            "itemName": "金色圣剑",
+            "avgPlacement": 2.3333,
+            "appearanceRate": 0.2,
+            "count": 3,
+            "firstRate": 0.3333,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 2.3333,
+            "appearanceRate": 0.2,
+            "count": 3,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643301",
+            "itemName": "影牙",
+            "avgPlacement": 4.5,
+            "appearanceRate": 0.1333,
+            "count": 2,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "41124",
+            "itemName": "星源装甲",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0667,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "641004",
+            "itemName": "分身镜",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0667,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "641007",
+            "itemName": "热血拳套",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0667,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643103",
+            "itemName": "无尽巨剑",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.0667,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643303",
+            "itemName": "末世",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0667,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643603",
+            "itemName": "近卫荣耀",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.0667,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "644118",
+            "itemName": "套娃枪",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.0667,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "644119",
+            "itemName": "磐石之心",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0667,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810098",
+            "itemName": "暗影战斧",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.0667,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810222",
+            "itemName": "逐日之弓",
+            "avgPlacement": 2.0,
+            "appearanceRate": 0.0667,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810250",
+            "itemName": "碎星锤",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0667,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 604.3333,
+        "appearanceRate": 0.1765,
+        "avgPlacement": 3.0,
+        "count": 3,
+        "heroId": "5141",
+        "averageItemCount": 1.3333,
+        "top3Rate": 0.6667,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.3333,
+            "itemIds": [
+              "41128",
+              "643502",
+              "643604"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "月影之力",
+              "不死鸟之眼",
+              "反伤重甲"
+            ],
+            "top3Rate": 0.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "亚连",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "41128",
+            "itemName": "月影之力",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "641010",
+            "itemName": "凝渊",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643502",
+            "itemName": "不死鸟之眼",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643604",
+            "itemName": "反伤重甲",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 379.3333,
+        "appearanceRate": 0.1765,
+        "avgPlacement": 1.6667,
+        "count": 3,
+        "heroId": "5211",
+        "averageItemCount": 2.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "海月",
+        "firstRate": 0.6667,
+        "items": [
+          {
+            "itemId": "643207",
+            "itemName": "金色圣剑",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643402",
+            "itemName": "法源之杯",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643501",
+            "itemName": "霸者重铠",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643502",
+            "itemName": "不死鸟之眼",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643602",
+            "itemName": "极寒风暴",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "644117",
+            "itemName": "阿科米亚之子",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.3333,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 772.0,
+        "appearanceRate": 0.0588,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "1361",
+        "averageItemCount": 0.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "武则天",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 822.0,
+        "appearanceRate": 0.0588,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "1501",
+        "averageItemCount": 3.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "itemIds": [
+              "641010",
+              "643301",
+              "643601"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "凝渊",
+              "影牙",
+              "不祥征兆"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 0.0,
+        "heroName": "韩信",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "641010",
+            "itemName": "凝渊",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643301",
+            "itemName": "影牙",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643601",
+            "itemName": "不祥征兆",
+            "avgPlacement": 3.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 999.0,
+        "appearanceRate": 0.0588,
+        "avgPlacement": 2.0,
+        "count": 1,
+        "heroId": "1661",
+        "averageItemCount": 0.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "亚瑟",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 999.0,
+        "appearanceRate": 0.0588,
+        "avgPlacement": 1.0,
+        "count": 1,
+        "heroId": "5031",
+        "averageItemCount": 1.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "狂铁",
+        "firstRate": 1.0,
+        "items": [
+          {
+            "itemId": "643702",
+            "itemName": "冥王",
+            "avgPlacement": 1.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 416.0,
+        "appearanceRate": 0.0588,
+        "avgPlacement": 2.0,
+        "count": 1,
+        "heroId": "5041",
+        "averageItemCount": 3.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [
+          {
+            "avgPlacement": 2.0,
+            "appearanceRate": 1.0,
+            "itemIds": [
+              "41126",
+              "643504",
+              "643604"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "星源星徽",
+              "红莲炎甲",
+              "反伤重甲"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "米莱狄",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "41126",
+            "itemName": "星源星徽",
+            "avgPlacement": 2.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643504",
+            "itemName": "红莲炎甲",
+            "avgPlacement": 2.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643604",
+            "itemName": "反伤重甲",
+            "avgPlacement": 2.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 243.0,
+        "appearanceRate": 0.0588,
+        "avgPlacement": 2.0,
+        "count": 1,
+        "heroId": "5051",
+        "averageItemCount": 0.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "瑶",
+        "firstRate": 0.0,
+        "items": []
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 952.2941,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.6471,
+        "itemIds": [
+          "41124",
+          "643402",
+          "643803"
+        ],
+        "count": 17,
+        "heroId": "1421",
+        "awakenedRate": 0.9412,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "星源装甲",
+          "法源之杯",
+          "炽热支配者"
+        ]
+      },
+      {
+        "avgLevel": 917.5882,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.5294,
+        "itemIds": [
+          "641006",
+          "643503",
+          "643603"
+        ],
+        "count": 17,
+        "heroId": "1831",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "鼓舞之戒",
+          "魔女斗篷",
+          "近卫荣耀"
+        ]
+      },
+      {
+        "avgLevel": 936.7333,
+        "recommendationCount": 1,
+        "appearanceRate": 0.8824,
+        "threeItemRate": 0.8,
+        "itemIds": [
+          "41124",
+          "643207",
+          "643803"
+        ],
+        "count": 15,
+        "heroId": "3551",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "星源装甲",
+          "金色圣剑",
+          "炽热支配者"
+        ]
+      },
+      {
+        "avgLevel": 919.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.5294,
+        "itemIds": [
+          "643105"
+        ],
+        "count": 17,
+        "heroId": "5631",
+        "awakenedRate": 0.9412,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "纯净苍穹"
+        ]
+      },
+      {
+        "avgLevel": 930.3125,
+        "recommendationCount": 0,
+        "appearanceRate": 0.9412,
+        "threeItemRate": 0.5,
+        "itemIds": [],
+        "count": 16,
+        "heroId": "1461",
+        "awakenedRate": 0.9375,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 604.3333,
+        "recommendationCount": 0,
+        "appearanceRate": 0.1765,
+        "threeItemRate": 0.3333,
+        "itemIds": [],
+        "count": 3,
+        "heroId": "5141",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 379.3333,
+        "recommendationCount": 0,
+        "appearanceRate": 0.1765,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 3,
+        "heroId": "5211",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 772.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.0588,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1361",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 822.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.0588,
+        "threeItemRate": 1.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1501",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 999.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.0588,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1661",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 999.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.0588,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "5031",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 416.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.0588,
+        "threeItemRate": 1.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "5041",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 243.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.0588,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "5051",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      }
+    ],
+    "lookupKey": "5|1421|1461|1831|3551|5631",
     "_snapshot": {
-      "status": "fetch_failed",
-      "message": "来源接口本次无法提供该阵容详情。仅展示本次排行摘要；未使用旧统计填充，可稍后重新更新。",
+      "status": "current",
       "query": {
-        "version": "v261112",
+        "version": "v261119",
         "gameType": "4",
         "subModeName": "大师场",
-        "time": 3,
+        "time": 7,
         "operator": "AND",
         "advancedMode": false,
         "filters": [],
         "exclusions": [],
         "page": 1,
         "pageSize": 12,
-        "minimumCount": 50,
-        "sortBy": "appearanceRate"
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "126"
       },
-      "fetchedAt": "2026-11-19T18:00:53.109379+00:00"
-    },
-    "heroes": [
-      {
-        "name": "嬴政",
-        "id": "1101"
-      },
-      {
-        "name": "鲁班七号",
-        "id": "1121"
-      },
-      {
-        "name": "庄周",
-        "id": "1131"
-      },
-      {
-        "name": "白起",
-        "id": "1201"
-      },
-      {
-        "name": "芈月",
-        "id": "1211"
-      },
-      {
-        "name": "老夫子",
-        "id": "1391"
-      },
-      {
-        "name": "西施",
-        "id": "5231"
-      },
-      {
-        "name": "蒙犽",
-        "id": "5241"
-      }
-    ],
-    "count": 228,
-    "appearanceRate": 0.0503,
-    "avgPlacement": 3.636,
-    "firstRate": 0.1184,
-    "top3Rate": 0.4474,
-    "recommendedUnits": [
-      {
-        "avgLevel": 417.057,
-        "recommendationCount": 2,
-        "appearanceRate": 1.0,
-        "threeItemRate": 0.386,
-        "itemIds": [
-          "643501",
-          "643601",
-          "643603"
-        ],
-        "count": 228,
-        "heroId": "1131",
-        "awakenedRate": 0.8553,
-        "recommendationType": "three_item"
-      },
-      {
-        "avgLevel": 465.4265,
-        "recommendationCount": 5,
-        "appearanceRate": 0.9254,
-        "threeItemRate": 0.4313,
-        "itemIds": [
-          "643103",
-          "643402",
-          "643803"
-        ],
-        "count": 211,
-        "heroId": "5241",
-        "awakenedRate": 0.872,
-        "recommendationType": "three_item"
-      },
-      {
-        "avgLevel": 561.3355,
-        "recommendationCount": 5,
-        "appearanceRate": 0.6667,
-        "threeItemRate": 0.6908,
-        "itemIds": [
-          "643202",
-          "643801",
-          "644116"
-        ],
-        "count": 152,
-        "heroId": "1101",
-        "awakenedRate": 0.9474,
-        "recommendationType": "three_item"
-      },
-      {
-        "avgLevel": 355.2018,
-        "recommendationCount": 7,
-        "appearanceRate": 1.0,
-        "threeItemRate": 0.1974,
-        "itemIds": [
-          "643302"
-        ],
-        "count": 228,
-        "heroId": "1121",
-        "awakenedRate": 0.8246,
-        "recommendationType": "single_item"
-      },
-      {
-        "avgLevel": 348.807,
-        "recommendationCount": 10,
-        "appearanceRate": 1.0,
-        "threeItemRate": 0.0877,
-        "itemIds": [
-          "7542"
-        ],
-        "count": 228,
-        "heroId": "5231",
-        "awakenedRate": 0.9693,
-        "recommendationType": "single_item"
-      },
-      {
-        "avgLevel": 322.573,
-        "recommendationCount": 0,
-        "appearanceRate": 0.8114,
-        "threeItemRate": 0.0378,
-        "itemIds": [],
-        "count": 185,
-        "heroId": "1201",
-        "awakenedRate": 0.7243,
-        "recommendationType": "none"
-      },
-      {
-        "avgLevel": 304.5189,
-        "recommendationCount": 0,
-        "appearanceRate": 0.8114,
-        "threeItemRate": 0.0919,
-        "itemIds": [],
-        "count": 185,
-        "heroId": "1211",
-        "awakenedRate": 0.9405,
-        "recommendationType": "none"
-      },
-      {
-        "avgLevel": 379.6139,
-        "recommendationCount": 0,
-        "appearanceRate": 0.443,
-        "threeItemRate": 0.0891,
-        "itemIds": [],
-        "count": 101,
-        "heroId": "1391",
-        "awakenedRate": 0.7327,
-        "recommendationType": "none"
-      }
-    ],
-    "variants": [],
-    "heroEquipment": []
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
   },
   "meta": {
-    "source": "https://www.datawxq.com/lineups?gameType=4&subModeName=大师场",
-    "api": "https://api.datatft.com/wzwxq/lineups/detail",
     "query": {
-      "version": "v261112",
+      "version": "v261119",
       "gameType": "4",
       "subModeName": "大师场",
-      "time": 3,
+      "time": 7,
       "operator": "AND",
       "advancedMode": false,
       "filters": [],
       "exclusions": [],
       "page": 1,
       "pageSize": 12,
-      "minimumCount": 50,
-      "sortBy": "appearanceRate"
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
     },
-    "downloadedAt": "2026-11-19T18:00:53.109379+00:00",
-    "total": 29,
-    "sourceTotal": 29,
-    "duplicateRows": 0,
-    "note": "少量跨页重复标识保留首次记录，不合并统计；如重复过多则停止更新。",
-    "sampleCount": 27210,
-    "detailFailures": 43
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
   }
 }

@@ -1,0 +1,212 @@
+{
+  "detail": {
+    "lineupKey": "5|1741|1871|5051|5171|5191",
+    "heroes": [
+      {
+        "name": "虞姬",
+        "id": "1741"
+      },
+      {
+        "name": "东皇太一",
+        "id": "1871"
+      },
+      {
+        "name": "瑶",
+        "id": "5051"
+      },
+      {
+        "name": "大司命",
+        "id": "5171"
+      },
+      {
+        "name": "敖隐",
+        "id": "5191"
+      }
+    ],
+    "count": 1,
+    "appearanceRate": 0.0111,
+    "avgPlacement": 4.0,
+    "firstRate": 0.0,
+    "top3Rate": 0.0,
+    "variants": [],
+    "heroEquipment": [
+      {
+        "avgLevel": 7.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.0,
+        "count": 1,
+        "heroId": "1741",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "虞姬",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 1.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.0,
+        "count": 1,
+        "heroId": "1871",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "东皇太一",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 1.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.0,
+        "count": 1,
+        "heroId": "5051",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "瑶",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 1.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.0,
+        "count": 1,
+        "heroId": "5171",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "大司命",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 1.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.0,
+        "count": 1,
+        "heroId": "5191",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "敖隐",
+        "firstRate": 0.0,
+        "items": []
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 7.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1741",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 1.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1871",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 1.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "5051",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 1.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "5171",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 1.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "5191",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      }
+    ],
+    "lookupKey": "5|1741|1871|5051|5171|5191",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "119"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

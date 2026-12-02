@@ -1,0 +1,478 @@
+{
+  "detail": {
+    "lineupKey": "10|1061|1241|1271|1281|1461|1841|1901|1911|5181|5211",
+    "heroes": [
+      {
+        "name": "小乔",
+        "id": "1061"
+      },
+      {
+        "name": "周瑜",
+        "id": "1241"
+      },
+      {
+        "name": "甄姬",
+        "id": "1271"
+      },
+      {
+        "name": "曹操",
+        "id": "1281"
+      },
+      {
+        "name": "露娜",
+        "id": "1461"
+      },
+      {
+        "name": "蔡文姬",
+        "id": "1841"
+      },
+      {
+        "name": "诸葛亮",
+        "id": "1901"
+      },
+      {
+        "name": "大乔",
+        "id": "1911"
+      },
+      {
+        "name": "马超",
+        "id": "5181"
+      },
+      {
+        "name": "海月",
+        "id": "5211"
+      }
+    ],
+    "count": 1,
+    "appearanceRate": 0.011,
+    "avgPlacement": 5.0,
+    "firstRate": 0.0,
+    "top3Rate": 0.0,
+    "variants": [],
+    "heroEquipment": [
+      {
+        "avgLevel": 249.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 5.0,
+        "count": 1,
+        "heroId": "1061",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "小乔",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 396.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 5.0,
+        "count": 1,
+        "heroId": "1241",
+        "averageItemCount": 1.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "周瑜",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643604",
+            "itemName": "反伤重甲",
+            "avgPlacement": 5.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 527.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 5.0,
+        "count": 1,
+        "heroId": "1271",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "甄姬",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 76.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 5.0,
+        "count": 1,
+        "heroId": "1281",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "曹操",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 43.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 5.0,
+        "count": 1,
+        "heroId": "1461",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "露娜",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 220.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 5.0,
+        "count": 1,
+        "heroId": "1841",
+        "averageItemCount": 1.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "蔡文姬",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643603",
+            "itemName": "近卫荣耀",
+            "avgPlacement": 5.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 419.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 5.0,
+        "count": 1,
+        "heroId": "1901",
+        "averageItemCount": 1.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "诸葛亮",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643402",
+            "itemName": "法源之杯",
+            "avgPlacement": 5.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 233.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 5.0,
+        "count": 1,
+        "heroId": "1911",
+        "averageItemCount": 2.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "大乔",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643104",
+            "itemName": "制裁之剑",
+            "avgPlacement": 5.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643402",
+            "itemName": "法源之杯",
+            "avgPlacement": 5.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 532.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 5.0,
+        "count": 1,
+        "heroId": "5181",
+        "averageItemCount": 3.0,
+        "top3Rate": 0.0,
+        "mvpRate": 1.0,
+        "builds": [
+          {
+            "avgPlacement": 5.0,
+            "appearanceRate": 1.0,
+            "itemIds": [
+              "643703",
+              "643705",
+              "810098"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "名刀·司命",
+              "魔律之刃",
+              "暗影战斧"
+            ],
+            "top3Rate": 0.0
+          }
+        ],
+        "awakenedRate": 1.0,
+        "heroName": "马超",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 5.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643705",
+            "itemName": "魔律之刃",
+            "avgPlacement": 5.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "810098",
+            "itemName": "暗影战斧",
+            "avgPlacement": 5.0,
+            "appearanceRate": 1.0,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 269.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 5.0,
+        "count": 1,
+        "heroId": "5211",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "海月",
+        "firstRate": 0.0,
+        "items": []
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 532.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 1.0,
+        "itemIds": [
+          "643703",
+          "643705",
+          "810098"
+        ],
+        "count": 1,
+        "heroId": "5181",
+        "awakenedRate": 1.0,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "名刀·司命",
+          "魔律之刃",
+          "暗影战斧"
+        ]
+      },
+      {
+        "avgLevel": 396.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "643604"
+        ],
+        "count": 1,
+        "heroId": "1241",
+        "awakenedRate": 1.0,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "反伤重甲"
+        ]
+      },
+      {
+        "avgLevel": 220.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "643603"
+        ],
+        "count": 1,
+        "heroId": "1841",
+        "awakenedRate": 1.0,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "近卫荣耀"
+        ]
+      },
+      {
+        "avgLevel": 249.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1061",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 527.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1271",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 76.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1281",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 43.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1461",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 419.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1901",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 233.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1911",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 269.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "5211",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      }
+    ],
+    "lookupKey": "10|1061|1241|1271|1281|1461|1841|1901|1911|5181|5211",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "110"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

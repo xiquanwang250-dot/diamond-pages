@@ -1,0 +1,142 @@
+{
+  "detail": {
+    "lineupKey": "1|5021",
+    "heroes": [
+      {
+        "name": "裴擒虎",
+        "id": "5021"
+      }
+    ],
+    "count": 8,
+    "appearanceRate": 0.0236,
+    "avgPlacement": 5.25,
+    "firstRate": 0.0,
+    "top3Rate": 0.0,
+    "variants": [],
+    "heroEquipment": [
+      {
+        "avgLevel": 128.375,
+        "appearanceRate": 1.0,
+        "avgPlacement": 5.25,
+        "count": 8,
+        "heroId": "5021",
+        "averageItemCount": 0.375,
+        "top3Rate": 0.0,
+        "mvpRate": 0.125,
+        "builds": [
+          {
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.125,
+            "itemIds": [
+              "641021",
+              "643304",
+              "810075"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "青莲剑谱",
+              "铸梦·逐风",
+              "砂之守卫"
+            ],
+            "top3Rate": 0.0
+          }
+        ],
+        "awakenedRate": 0.25,
+        "heroName": "裴擒虎",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "641021",
+            "itemName": "青莲剑谱",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.125,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643304",
+            "itemName": "铸梦·逐风",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.125,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "810075",
+            "itemName": "砂之守卫",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.125,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 128.375,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.125,
+        "itemIds": [
+          "641021",
+          "643304",
+          "810075"
+        ],
+        "count": 8,
+        "heroId": "5021",
+        "awakenedRate": 0.25,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "青莲剑谱",
+          "铸梦·逐风",
+          "砂之守卫"
+        ]
+      }
+    ],
+    "lookupKey": "1|5021",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "122"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

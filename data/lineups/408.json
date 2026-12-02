@@ -1,0 +1,495 @@
+{
+  "detail": {
+    "lineupKey": "5|1561|5051|5061|5171|5771",
+    "heroes": [
+      {
+        "name": "张良",
+        "id": "1561"
+      },
+      {
+        "name": "瑶",
+        "id": "5051"
+      },
+      {
+        "name": "云中君",
+        "id": "5061"
+      },
+      {
+        "name": "大司命",
+        "id": "5171"
+      },
+      {
+        "name": "少司缘",
+        "id": "5771"
+      }
+    ],
+    "count": 4,
+    "appearanceRate": 0.0149,
+    "avgPlacement": 4.5,
+    "firstRate": 0.0,
+    "top3Rate": 0.25,
+    "variants": [
+      {
+        "addedHeroes": [
+          {
+            "id": "1351"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "项羽",
+            "id": "1351"
+          },
+          {
+            "name": "张良",
+            "id": "1561"
+          },
+          {
+            "name": "瑶",
+            "id": "5051"
+          },
+          {
+            "name": "云中君",
+            "id": "5061"
+          },
+          {
+            "name": "大司命",
+            "id": "5171"
+          },
+          {
+            "name": "少司缘",
+            "id": "5771"
+          }
+        ],
+        "lineupKey": "6|1351|1561|5051|5061|5171|5771",
+        "appearanceRate": 0.25,
+        "avgPlacement": 4.0,
+        "similarity": 0.8333,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 0.0
+      },
+      {
+        "addedHeroes": [
+          {
+            "id": "1871"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "张良",
+            "id": "1561"
+          },
+          {
+            "name": "东皇太一",
+            "id": "1871"
+          },
+          {
+            "name": "瑶",
+            "id": "5051"
+          },
+          {
+            "name": "云中君",
+            "id": "5061"
+          },
+          {
+            "name": "大司命",
+            "id": "5171"
+          },
+          {
+            "name": "少司缘",
+            "id": "5771"
+          }
+        ],
+        "lineupKey": "6|1561|1871|5051|5061|5171|5771",
+        "appearanceRate": 0.25,
+        "avgPlacement": 3.0,
+        "similarity": 0.8333,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 1.0
+      },
+      {
+        "addedHeroes": [
+          {
+            "id": "1351"
+          },
+          {
+            "id": "1741"
+          }
+        ],
+        "removedHeroes": [],
+        "heroes": [
+          {
+            "name": "项羽",
+            "id": "1351"
+          },
+          {
+            "name": "张良",
+            "id": "1561"
+          },
+          {
+            "name": "虞姬",
+            "id": "1741"
+          },
+          {
+            "name": "瑶",
+            "id": "5051"
+          },
+          {
+            "name": "云中君",
+            "id": "5061"
+          },
+          {
+            "name": "大司命",
+            "id": "5171"
+          },
+          {
+            "name": "少司缘",
+            "id": "5771"
+          }
+        ],
+        "lineupKey": "7|1351|1561|1741|5051|5061|5171|5771",
+        "appearanceRate": 0.25,
+        "avgPlacement": 6.0,
+        "similarity": 0.7143,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 0.0
+      }
+    ],
+    "heroEquipment": [
+      {
+        "avgLevel": 15.25,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.5,
+        "count": 4,
+        "heroId": "1561",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.25,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "张良",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 16.25,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.5,
+        "count": 4,
+        "heroId": "5051",
+        "averageItemCount": 0.25,
+        "top3Rate": 0.25,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "瑶",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643603",
+            "itemName": "近卫荣耀",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 104.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.5,
+        "count": 4,
+        "heroId": "5061",
+        "averageItemCount": 0.75,
+        "top3Rate": 0.25,
+        "mvpRate": 0.25,
+        "builds": [
+          {
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.25,
+            "itemIds": [
+              "641010",
+              "643304",
+              "643703"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "凝渊",
+              "铸梦·逐风",
+              "名刀·司命"
+            ],
+            "top3Rate": 0.0
+          }
+        ],
+        "awakenedRate": 0.75,
+        "heroName": "云中君",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "641010",
+            "itemName": "凝渊",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643304",
+            "itemName": "铸梦·逐风",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.25,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 13.25,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.5,
+        "count": 4,
+        "heroId": "5171",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.25,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "大司命",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 10.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.5,
+        "count": 4,
+        "heroId": "5771",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.25,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "少司缘",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 12.0,
+        "appearanceRate": 0.5,
+        "avgPlacement": 5.0,
+        "count": 2,
+        "heroId": "1351",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "项羽",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 45.0,
+        "appearanceRate": 0.25,
+        "avgPlacement": 6.0,
+        "count": 1,
+        "heroId": "1741",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "虞姬",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 6.0,
+        "appearanceRate": 0.25,
+        "avgPlacement": 3.0,
+        "count": 1,
+        "heroId": "1871",
+        "averageItemCount": 0.0,
+        "top3Rate": 1.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "东皇太一",
+        "firstRate": 0.0,
+        "items": []
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 104.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.25,
+        "itemIds": [
+          "641010",
+          "643304",
+          "643703"
+        ],
+        "count": 4,
+        "heroId": "5061",
+        "awakenedRate": 0.75,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "凝渊",
+          "铸梦·逐风",
+          "名刀·司命"
+        ]
+      },
+      {
+        "avgLevel": 16.25,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "643603"
+        ],
+        "count": 4,
+        "heroId": "5051",
+        "awakenedRate": 0.0,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "近卫荣耀"
+        ]
+      },
+      {
+        "avgLevel": 15.25,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 4,
+        "heroId": "1561",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 13.25,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 4,
+        "heroId": "5171",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 10.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 4,
+        "heroId": "5771",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 12.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.5,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 2,
+        "heroId": "1351",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 45.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.25,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1741",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 6.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.25,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1871",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      }
+    ],
+    "lookupKey": "5|1561|5051|5061|5171|5771",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "120"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

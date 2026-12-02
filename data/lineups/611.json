@@ -1,0 +1,142 @@
+{
+  "detail": {
+    "lineupKey": "1|5181",
+    "heroes": [
+      {
+        "name": "马超",
+        "id": "5181"
+      }
+    ],
+    "count": 5,
+    "appearanceRate": 0.0268,
+    "avgPlacement": 5.0,
+    "firstRate": 0.0,
+    "top3Rate": 0.2,
+    "variants": [],
+    "heroEquipment": [
+      {
+        "avgLevel": 206.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 5.0,
+        "count": 5,
+        "heroId": "5181",
+        "averageItemCount": 0.6,
+        "top3Rate": 0.2,
+        "mvpRate": 0.2,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.2,
+            "itemIds": [
+              "643803",
+              "644107",
+              "810223"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "炽热支配者",
+              "魂祭绝刃",
+              "徐行·凛冬"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 0.6,
+        "heroName": "马超",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "644107",
+            "itemName": "魂祭绝刃",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810223",
+            "itemName": "徐行·凛冬",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 206.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.2,
+        "itemIds": [
+          "643803",
+          "644107",
+          "810223"
+        ],
+        "count": 5,
+        "heroId": "5181",
+        "awakenedRate": 0.6,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "炽热支配者",
+          "魂祭绝刃",
+          "徐行·凛冬"
+        ]
+      }
+    ],
+    "lookupKey": "1|5181",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "157"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

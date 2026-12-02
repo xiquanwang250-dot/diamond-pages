@@ -1,0 +1,628 @@
+{
+  "detail": {
+    "lineupKey": "6|1061|1111|1131|1191|1241|1841",
+    "heroes": [
+      {
+        "name": "小乔",
+        "id": "1061"
+      },
+      {
+        "name": "孙尚香",
+        "id": "1111"
+      },
+      {
+        "name": "庄周",
+        "id": "1131"
+      },
+      {
+        "name": "扁鹊",
+        "id": "1191"
+      },
+      {
+        "name": "周瑜",
+        "id": "1241"
+      },
+      {
+        "name": "蔡文姬",
+        "id": "1841"
+      }
+    ],
+    "count": 5,
+    "appearanceRate": 0.0125,
+    "avgPlacement": 4.8,
+    "firstRate": 0.0,
+    "top3Rate": 0.0,
+    "variants": [
+      {
+        "addedHeroes": [
+          {
+            "id": "1231"
+          }
+        ],
+        "removedHeroes": [
+          {
+            "id": "1131"
+          }
+        ],
+        "heroes": [
+          {
+            "name": "小乔",
+            "id": "1061"
+          },
+          {
+            "name": "孙尚香",
+            "id": "1111"
+          },
+          {
+            "name": "扁鹊",
+            "id": "1191"
+          },
+          {
+            "name": "吕布",
+            "id": "1231"
+          },
+          {
+            "name": "周瑜",
+            "id": "1241"
+          },
+          {
+            "name": "蔡文姬",
+            "id": "1841"
+          }
+        ],
+        "lineupKey": "6|1061|1111|1191|1231|1241|1841",
+        "appearanceRate": 0.2,
+        "avgPlacement": 4.0,
+        "similarity": 0.7143,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 0.0
+      },
+      {
+        "addedHeroes": [
+          {
+            "id": "1271"
+          }
+        ],
+        "removedHeroes": [
+          {
+            "id": "1111"
+          }
+        ],
+        "heroes": [
+          {
+            "name": "小乔",
+            "id": "1061"
+          },
+          {
+            "name": "庄周",
+            "id": "1131"
+          },
+          {
+            "name": "扁鹊",
+            "id": "1191"
+          },
+          {
+            "name": "周瑜",
+            "id": "1241"
+          },
+          {
+            "name": "甄姬",
+            "id": "1271"
+          },
+          {
+            "name": "蔡文姬",
+            "id": "1841"
+          }
+        ],
+        "lineupKey": "6|1061|1131|1191|1241|1271|1841",
+        "appearanceRate": 0.2,
+        "avgPlacement": 5.0,
+        "similarity": 0.7143,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 0.0
+      },
+      {
+        "addedHeroes": [
+          {
+            "id": "1281"
+          }
+        ],
+        "removedHeroes": [
+          {
+            "id": "1111"
+          }
+        ],
+        "heroes": [
+          {
+            "name": "小乔",
+            "id": "1061"
+          },
+          {
+            "name": "庄周",
+            "id": "1131"
+          },
+          {
+            "name": "扁鹊",
+            "id": "1191"
+          },
+          {
+            "name": "周瑜",
+            "id": "1241"
+          },
+          {
+            "name": "曹操",
+            "id": "1281"
+          },
+          {
+            "name": "蔡文姬",
+            "id": "1841"
+          }
+        ],
+        "lineupKey": "6|1061|1131|1191|1241|1281|1841",
+        "appearanceRate": 0.2,
+        "avgPlacement": 6.0,
+        "similarity": 0.7143,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 0.0
+      },
+      {
+        "addedHeroes": [
+          {
+            "id": "1901"
+          }
+        ],
+        "removedHeroes": [
+          {
+            "id": "1111"
+          }
+        ],
+        "heroes": [
+          {
+            "name": "小乔",
+            "id": "1061"
+          },
+          {
+            "name": "庄周",
+            "id": "1131"
+          },
+          {
+            "name": "扁鹊",
+            "id": "1191"
+          },
+          {
+            "name": "周瑜",
+            "id": "1241"
+          },
+          {
+            "name": "蔡文姬",
+            "id": "1841"
+          },
+          {
+            "name": "诸葛亮",
+            "id": "1901"
+          }
+        ],
+        "lineupKey": "6|1061|1131|1191|1241|1841|1901",
+        "appearanceRate": 0.2,
+        "avgPlacement": 5.0,
+        "similarity": 0.7143,
+        "count": 1,
+        "lineupCode": "",
+        "firstRate": 0.0,
+        "top3Rate": 0.0
+      }
+    ],
+    "heroEquipment": [
+      {
+        "avgLevel": 47.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.8,
+        "count": 5,
+        "heroId": "1061",
+        "averageItemCount": 0.2,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.4,
+        "heroName": "小乔",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643301",
+            "itemName": "影牙",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 33.4,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.8,
+        "count": 5,
+        "heroId": "1191",
+        "averageItemCount": 0.8,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "扁鹊",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643208",
+            "itemName": "自然法杖",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643703",
+            "itemName": "名刀·司命",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643802",
+            "itemName": "贤者之书",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 31.0,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.8,
+        "count": 5,
+        "heroId": "1241",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "周瑜",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 56.2,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.8,
+        "count": 5,
+        "heroId": "1841",
+        "averageItemCount": 0.8,
+        "top3Rate": 0.0,
+        "mvpRate": 0.2,
+        "builds": [],
+        "awakenedRate": 1.0,
+        "heroName": "蔡文姬",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643501",
+            "itemName": "霸者重铠",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643603",
+            "itemName": "近卫荣耀",
+            "avgPlacement": 4.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643604",
+            "itemName": "反伤重甲",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 5.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          }
+        ]
+      },
+      {
+        "avgLevel": 38.75,
+        "appearanceRate": 0.8,
+        "avgPlacement": 5.0,
+        "count": 4,
+        "heroId": "1131",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.5,
+        "heroName": "庄周",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 29.0,
+        "appearanceRate": 0.4,
+        "avgPlacement": 4.0,
+        "count": 2,
+        "heroId": "1111",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "孙尚香",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 4.0,
+        "appearanceRate": 0.2,
+        "avgPlacement": 4.0,
+        "count": 1,
+        "heroId": "1231",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "吕布",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 27.0,
+        "appearanceRate": 0.2,
+        "avgPlacement": 5.0,
+        "count": 1,
+        "heroId": "1271",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "甄姬",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 28.0,
+        "appearanceRate": 0.2,
+        "avgPlacement": 6.0,
+        "count": 1,
+        "heroId": "1281",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 0.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "曹操",
+        "firstRate": 0.0,
+        "items": []
+      },
+      {
+        "avgLevel": 29.0,
+        "appearanceRate": 0.2,
+        "avgPlacement": 5.0,
+        "count": 1,
+        "heroId": "1901",
+        "averageItemCount": 0.0,
+        "top3Rate": 0.0,
+        "mvpRate": 1.0,
+        "builds": [],
+        "awakenedRate": 0.0,
+        "heroName": "诸葛亮",
+        "firstRate": 0.0,
+        "items": []
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 47.0,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "643301"
+        ],
+        "count": 5,
+        "heroId": "1061",
+        "awakenedRate": 0.4,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "影牙"
+        ]
+      },
+      {
+        "avgLevel": 33.4,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [
+          "643802"
+        ],
+        "count": 5,
+        "heroId": "1191",
+        "awakenedRate": 1.0,
+        "recommendationType": "single_item",
+        "itemNames": [
+          "贤者之书"
+        ]
+      },
+      {
+        "avgLevel": 31.0,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 5,
+        "heroId": "1241",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 56.2,
+        "recommendationCount": 0,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 5,
+        "heroId": "1841",
+        "awakenedRate": 1.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 38.75,
+        "recommendationCount": 0,
+        "appearanceRate": 0.8,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 4,
+        "heroId": "1131",
+        "awakenedRate": 0.5,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 29.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.4,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 2,
+        "heroId": "1111",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 4.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.2,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1231",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 27.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.2,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1271",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 28.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.2,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1281",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      },
+      {
+        "avgLevel": 29.0,
+        "recommendationCount": 0,
+        "appearanceRate": 0.2,
+        "threeItemRate": 0.0,
+        "itemIds": [],
+        "count": 1,
+        "heroId": "1901",
+        "awakenedRate": 0.0,
+        "recommendationType": "none",
+        "itemNames": []
+      }
+    ],
+    "lookupKey": "6|1061|1111|1131|1191|1241|1841",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "146"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

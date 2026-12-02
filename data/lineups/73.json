@@ -1,0 +1,142 @@
+{
+  "detail": {
+    "lineupKey": "1|1741",
+    "heroes": [
+      {
+        "name": "虞姬",
+        "id": "1741"
+      }
+    ],
+    "count": 17,
+    "appearanceRate": 0.0301,
+    "avgPlacement": 4.8824,
+    "firstRate": 0.0,
+    "top3Rate": 0.1765,
+    "variants": [],
+    "heroEquipment": [
+      {
+        "avgLevel": 66.5882,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.8824,
+        "count": 17,
+        "heroId": "1741",
+        "averageItemCount": 0.1765,
+        "top3Rate": 0.1765,
+        "mvpRate": 0.0588,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "itemIds": [
+              "643205",
+              "644111",
+              "810222"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "寒霜侵袭",
+              "怒神项链",
+              "逐日之弓"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 0.8235,
+        "heroName": "虞姬",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "643205",
+            "itemName": "寒霜侵袭",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "644111",
+            "itemName": "怒神项链",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "810222",
+            "itemName": "逐日之弓",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.0588,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 66.5882,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.0588,
+        "itemIds": [
+          "643205",
+          "644111",
+          "810222"
+        ],
+        "count": 17,
+        "heroId": "1741",
+        "awakenedRate": 0.8235,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "寒霜侵袭",
+          "怒神项链",
+          "逐日之弓"
+        ]
+      }
+    ],
+    "lookupKey": "1|1741",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "159"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

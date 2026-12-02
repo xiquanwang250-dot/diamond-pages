@@ -1,0 +1,160 @@
+{
+  "detail": {
+    "lineupKey": "1|1211",
+    "heroes": [
+      {
+        "name": "芈月",
+        "id": "1211"
+      }
+    ],
+    "count": 5,
+    "appearanceRate": 0.0641,
+    "avgPlacement": 4.6,
+    "firstRate": 0.0,
+    "top3Rate": 0.2,
+    "variants": [],
+    "heroEquipment": [
+      {
+        "avgLevel": 201.8,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.6,
+        "count": 5,
+        "heroId": "1211",
+        "averageItemCount": 1.0,
+        "top3Rate": 0.2,
+        "mvpRate": 0.2,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.2,
+            "itemIds": [
+              "641003",
+              "643207",
+              "644004"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "聚灵法杖",
+              "金色圣剑",
+              "灵泉法杖"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 0.2,
+        "heroName": "芈月",
+        "firstRate": 0.0,
+        "items": [
+          {
+            "itemId": "641003",
+            "itemName": "聚灵法杖",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643207",
+            "itemName": "金色圣剑",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643602",
+            "itemName": "极寒风暴",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "643705",
+            "itemName": "魔律之刃",
+            "avgPlacement": 6.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 0.0
+          },
+          {
+            "itemId": "644004",
+            "itemName": "灵泉法杖",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.2,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 201.8,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.2,
+        "itemIds": [
+          "641003",
+          "643207",
+          "644004"
+        ],
+        "count": 5,
+        "heroId": "1211",
+        "awakenedRate": 0.2,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "聚灵法杖",
+          "金色圣剑",
+          "灵泉法杖"
+        ]
+      }
+    ],
+    "lookupKey": "1|1211",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "116"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}

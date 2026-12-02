@@ -1,0 +1,151 @@
+{
+  "detail": {
+    "lineupKey": "1|3121",
+    "heroes": [
+      {
+        "name": "沈梦溪",
+        "id": "3121"
+      }
+    ],
+    "count": 8,
+    "appearanceRate": 0.025,
+    "avgPlacement": 4.375,
+    "firstRate": 0.125,
+    "top3Rate": 0.25,
+    "variants": [],
+    "heroEquipment": [
+      {
+        "avgLevel": 100.375,
+        "appearanceRate": 1.0,
+        "avgPlacement": 4.375,
+        "count": 8,
+        "heroId": "3121",
+        "averageItemCount": 0.5,
+        "top3Rate": 0.25,
+        "mvpRate": 0.125,
+        "builds": [
+          {
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.125,
+            "itemIds": [
+              "641006",
+              "643803",
+              "644109"
+            ],
+            "count": 1,
+            "firstRate": 0.0,
+            "itemNames": [
+              "鼓舞之戒",
+              "炽热支配者",
+              "灵泉项链"
+            ],
+            "top3Rate": 1.0
+          }
+        ],
+        "awakenedRate": 0.375,
+        "heroName": "沈梦溪",
+        "firstRate": 0.125,
+        "items": [
+          {
+            "itemId": "641006",
+            "itemName": "鼓舞之戒",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.125,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643402",
+            "itemName": "法源之杯",
+            "avgPlacement": 1.0,
+            "appearanceRate": 0.125,
+            "count": 1,
+            "firstRate": 1.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "643803",
+            "itemName": "炽热支配者",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.125,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          },
+          {
+            "itemId": "644109",
+            "itemName": "灵泉项链",
+            "avgPlacement": 3.0,
+            "appearanceRate": 0.125,
+            "count": 1,
+            "firstRate": 0.0,
+            "top3Rate": 1.0
+          }
+        ]
+      }
+    ],
+    "recommendedUnits": [
+      {
+        "avgLevel": 100.375,
+        "recommendationCount": 1,
+        "appearanceRate": 1.0,
+        "threeItemRate": 0.125,
+        "itemIds": [
+          "641006",
+          "643803",
+          "644109"
+        ],
+        "count": 8,
+        "heroId": "3121",
+        "awakenedRate": 0.375,
+        "recommendationType": "three_item",
+        "itemNames": [
+          "鼓舞之戒",
+          "炽热支配者",
+          "灵泉项链"
+        ]
+      }
+    ],
+    "lookupKey": "1|3121",
+    "_snapshot": {
+      "status": "current",
+      "query": {
+        "version": "v261119",
+        "gameType": "4",
+        "subModeName": "大师场",
+        "time": 7,
+        "operator": "AND",
+        "advancedMode": false,
+        "filters": [],
+        "exclusions": [],
+        "page": 1,
+        "pageSize": 12,
+        "minimumCount": 1,
+        "sortBy": "appearanceRate",
+        "groupingMode": "rosterSimilarity",
+        "initialPackId": "103"
+      },
+      "fetchedAt": "2026-12-02T11:44:35.241925+00:00"
+    }
+  },
+  "meta": {
+    "query": {
+      "version": "v261119",
+      "gameType": "4",
+      "subModeName": "大师场",
+      "time": 7,
+      "operator": "AND",
+      "advancedMode": false,
+      "filters": [],
+      "exclusions": [],
+      "page": 1,
+      "pageSize": 12,
+      "minimumCount": 1,
+      "sortBy": "appearanceRate",
+      "groupingMode": "rosterSimilarity"
+    },
+    "downloadedAt": "2026-12-02T11:44:35.241925+00:00",
+    "detailFailures": 0
+  }
+}
