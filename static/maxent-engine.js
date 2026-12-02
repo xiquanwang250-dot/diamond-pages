@@ -9,9 +9,37 @@ function distribution(p,avg){const key=p+':'+avg;if(cache.has(key))return cache.
  if(cache.size>20000)cache.clear();cache.set(key,probs);return probs;
 }
 function bounds(p,avg,event='normal'){distribution(p,avg);const payout=payouts[event];if(p===1)return [payout[0],payout[0]];const m=(avg-p)/(1-p),possible=[];for(let a=2;a<=6;a++)for(let b=a;b<=6;b++){let q;if(a===b){if(Math.abs(m-a)>EPS)continue;q=1;}else{q=(b-m)/(b-a);if(q < -EPS||q>1+EPS)continue;q=Math.max(0,Math.min(1,q));}possible.push(p*payout[0]+(1-p)*(q*payout[a-1]+(1-q)*payout[b-1]));}return [Math.min(...possible),Math.max(...possible)];}
-function estimate(obj,pool,event='normal'){let p=num(obj,'top1Rate','第一名比例(%)');const avg=num(obj,'averageRank','平均排名');if(p===null||p<0||p>100)throw Error('缺少有效夺冠率。');p/=100;if(event==='winner_take_all')return {p1:p,p2:null,p3:null,top3:null,avg,probabilities:null,reward_ratio:p,reward:pool*p,low:p,high:p};if(avg===null)throw Error('缺少有效平均名次。');const probs=distribution(p,avg),ratio=probs.reduce((a,v,i)=>a+v*payouts[event][i],0),[low,high]=bounds(p,avg,event);return {p1:p,p2:probs[1],p3:probs[2],top3:probs[0]+probs[1]+probs[2],avg,probabilities:probs,reward_ratio:ratio,reward:pool*ratio,low,high};}
+function observedDistribution(p, top3, avg) {
+ if (![p,top3,avg].every(Number.isFinite) || p<0 || top3<p || top3>1) throw Error('观测登顶率和前三率无效。');
+ const a=top3-p, b=1-top3, minimum=p+2*a+4*b, maximum=p+3*a+6*b;
+ if (avg<minimum-.0005 || avg>maximum+.0005) throw Error('观测登顶率、前三率和平均名次不一致。');
+ const target=Math.max(minimum,Math.min(maximum,avg));
+ function at(lambda) {
+  const probabilities=[p];
+  for (const [ranks,mass] of [[[2,3],a],[[4,5,6],b]]) {
+   const logs=ranks.map(k=>lambda*k), maximum=Math.max(...logs);
+   const weights=logs.map(x=>Math.exp(x-maximum)), total=weights.reduce((s,x)=>s+x,0);
+   probabilities.push(...weights.map(w=>mass*w/total));
+  }
+  return probabilities;
+ }
+ let low=-1000, high=1000;
+ for(let i=0;i<100;i++) {
+  const lambda=(low+high)/2, mean=at(lambda).reduce((s,x,i)=>s+(i+1)*x,0);
+  if(mean<target) low=lambda; else high=lambda;
+ }
+ const base=p+3*a+4*b, fixed=.5*p+.2*a;
+ return {probs:at((low+high)/2),low:fixed+.1*Math.max(0,base-target),high:fixed+.1*Math.min(a,base+2*b-target)};
+}
+function estimate(obj,pool,event='normal'){let p=num(obj,'top1Rate','第一名比例(%)');const avg=num(obj,'averageRank','平均排名');if(p===null||p<0||p>100)throw Error('缺少有效夺冠率。');p/=100;if(event==='winner_take_all')return {p1:p,p2:null,p3:null,top3:null,avg,probabilities:null,reward_ratio:p,reward:pool*p,low:p,high:p};if(avg===null)throw Error('缺少有效平均名次。');const observed=num(obj,'top3Rate','前三比例(%)'), fit=observed===null?null:observedDistribution(p,observed/100,avg),probs=fit?fit.probs:distribution(p,avg),ratio=probs.reduce((a,v,i)=>a+v*payouts[event][i],0),[low,high]=fit?[fit.low,fit.high]:bounds(p,avg,event);return {p1:p,p2:probs[1],p3:probs[2],top3:probs[0]+probs[1]+probs[2],avg,probabilities:probs,reward_ratio:ratio,reward:pool*ratio,low,high};}
 function strictBaseline(pack,items,pool,manual=null,event='normal'){
  if(manual!==null){const probs=[1,2,3,4,5,6].map(k=>Number(k===manual)),ratio=payouts[event][manual-1];return [{p1:probs[0],p2:probs[1],p3:probs[2],top3:probs[0]+probs[1]+probs[2],avg:manual,probabilities:probs,reward_ratio:ratio,reward:pool*ratio,low:ratio,high:ratio,residual:null,source:'手动确定名次情景'},['手动名次是假设情景，不是模型预测。']];}
+ if(pack.baselinePolicy==='observed') {
+  const observed=pack.observedBaseline;
+  if(!observed?.sampleCount) return [null,['该拍卖缺少可区分且有效的未购买记录，停止出价。']];
+  try { return [{...estimate(observed,pool,event),residual:null,source:'网站未购买记录（清理后按场次加权）',approximate:false},['未购买与购买统计仍存在局势和选择差异，不保证因果收益。']]; }
+  catch(error) { return [null,[error.message]]; }
+ }
  if(!items.length)return [null,['本轮没有拍品，无法反推基准。']];const p=num(pack,'top1Rate','第一名比例(%)'),avg=num(pack,'averageRank','平均排名');if(p===null||p<0||p>100)return [null,['缺少阵容整体夺冠率。']];if(event==='normal')try{estimate(pack,pool,event)}catch(e){return [null,['阵容整体指标无效：'+e.message]];}
  let usage=0,champions=0,ranks=0;for(const item of items){const u=num(item,'usageRate','使用率(%)'),rate=num(item,'top1Rate','第一名比例(%)'),rank=num(item,'averageRank','平均排名');if(u===null||u<0||u>100||rate===null||rate<0||rate>100)return [null,['本轮有拍品缺少有效使用率或夺冠率，停止反推。']];if(event==='normal')try{estimate(item,pool,event)}catch(e){return [null,['本轮拍品指标无效：'+e.message]];}usage+=u/100;champions+=u/100*rate;if(rank!==null)ranks+=u/100*rank;}
  const residual=1-usage;if(residual<.1-EPS)return [null,['未覆盖使用率不足10%，停止反推；可指定手动不买名次。']];const rawRate=(p-champions)/residual,rawAvg=avg===null?null:(avg-ranks)/residual;let base;try{base=estimate({top1Rate:rawRate,averageRank:rawAvg},pool,event)}catch(e){return [null,['反推基准不合理：'+e.message]];}
@@ -27,7 +55,7 @@ function regularizedDistribution(prior,r,t1,tmean){
  }const result=state(beta).q;if(fitCache.size>20000)fitCache.clear();fitCache.set(key,result);return result;
 }
 function baseline(pack,items,pool,manual=null,event='normal'){
- const [exact,messages]=strictBaseline(pack,items,pool,manual,event);if(exact!==null||manual!==null||!items.length)return [exact,messages];
+ const [exact,messages]=strictBaseline(pack,items,pool,manual,event);if(exact!==null||manual!==null||!items.length||pack.baselinePolicy==='observed')return [exact,messages];
  try{const overall=estimate(pack,pool,event),p=overall.p1,avg=num(pack,'averageRank','平均排名');let prior;if(event==='normal')prior=distribution(p,avg);else{try{prior=distribution(p,avg)}catch{prior=[p,...Array(5).fill((1-p)/5)];}}
  let usage=0,champions=0,means=0;for(const item of items){const u=num(item,'usageRate','使用率(%)'),rate=num(item,'top1Rate','第一名比例(%)'),rank=num(item,'averageRank','平均排名');if(u===null||u<0||u>100||rate===null||rate<0||rate>100)throw Error('拍品指标缺失或无效。');if(event==='normal')estimate(item,pool,event);usage+=u/100;champions+=u/100*rate/100;if(event==='normal')means+=u/100*(rank-1)/5;}
  const r=Math.max(0,1-usage),targetMean=event==='normal'?(avg-1)/5-means:0;let base;
@@ -42,10 +70,10 @@ function number(p,key,def,lo,hi,integer=false){const raw=Object.hasOwn(p,key)?p[
 function calculate(data,p,records=[]){
  if(p.empirical){const result=empiricalCalculate(data,p,records);result.algorithm='empirical';return result;}
  const rnd=number(p,'round',1,1,12,true),pool=number(p,'pool',10000,0,1e12),safety=number(p,'safety',.7,0,1),manual=p.manual_rank==null||p.manual_rank===''?null:number(p,'manual_rank',null,1,6,true),budget=p.budget==null||p.budget===''?null:number(p,'budget',null,0,1e12),event=p.event??'normal',mode=p.auction_mode??'same_price';
- if(!Object.hasOwn(payouts,event))throw Error('未知特殊事件。');if(!['same_price','no_sale'].includes(mode))throw Error('未知成交假设。');const pack=data.packs.find(r=>r.key===p.pack);if(!pack)throw Error('没有找到该卡包。');const items=data.talents.filter(t=>t['阵容标识']===p.pack&&t['回合']===rnd);if(!items.length)throw Error('该轮次暂无拍品数据。');const baseResult=baseline(pack,items,pool,manual,event);
- const rows=items.map(item=>{const x=evaluate(pack,items,item,pool,safety,manual,budget,mode,event,baseResult),b=x.base,t=x.bought;return {...item,'P1(%)':t?round(t.p1*100,2):null,'P2估计(%)':t?.p2==null?null:round(t.p2*100,2),'P3估计(%)':t?.p3==null?null:round(t.p3*100,2),'前三比例(%)':t?.top3==null?null:round(t.top3*100,2),'天赋预期收益':t?round(t.reward):null,'反推不买冠军率(%)':b?round(b.p1*100,2):null,'反推不买前三率(%)':b?.top3==null?null:round(b.top3*100,2),'反推不买平均排名':b?.avg==null?null:round(b.avg,3),'未覆盖使用率(%)':b?.residual==null?null:round(b.residual,2),'不买预期收益':b?round(b.reward):null,'天赋收益增量':round(x.delta),'建议最高出价':p.conservative?x.robust_bid:x.bid,'理论最高出价':round(x.theoretical_bid,2),'理论价区间下限':round(x.theoretical_low,2),'理论价区间上限':round(x.theoretical_high,2),'稳健建议价':x.robust_bid,'样本数':null,'样本层级':'未知','概率来源':event==='winner_take_all'?'观测夺冠率':'夺冠率与平均名次约束的最大熵推算','前三率来源':event==='winner_take_all'?'不适用':'模型推算，非观测值','历史冠军率95%近似区间':null,'历史前三率95%近似区间':null,'特殊事件':event==='winner_take_all'?'夺冠独享':'普通分配','基准来源':b?.source||'无有效基准','P2:P3经验比例':t?.p3?t.p2/t.p3:null,'估值警告':x.warnings.join(' ')};});
+ if(!Object.hasOwn(payouts,event))throw Error('未知特殊事件。');if(!['same_price','no_sale'].includes(mode))throw Error('未知成交假设。');let pack=data.packs.find(r=>r.key===p.pack);if(!pack)throw Error('没有找到该卡包。');const stage=p.auction_stage??'normal';if(!['normal','showtime'].includes(stage))throw Error('未知拍卖阶段。');pack={...pack,observedBaseline:(data.baselines||[]).find(b=>b.packKey===p.pack&&b.round===rnd&&b.stage===stage)};const items=data.talents.filter(t=>t['阵容标识']===p.pack&&t['回合']===rnd&&(t.auctionStage??'normal')===stage);if(!items.length)throw Error('该轮次暂无拍品数据。');const baseResult=baseline(pack,items,pool,manual,event);
+ const rows=items.map(item=>{const x=evaluate(pack,items,item,pool,safety,manual,budget,mode,event,baseResult),b=x.base,t=x.bought;return {...item,'P1(%)':t?round(t.p1*100,2):null,'P2估计(%)':t?.p2==null?null:round(t.p2*100,2),'P3估计(%)':t?.p3==null?null:round(t.p3*100,2),'前三比例(%)':t?.top3==null?null:round(t.top3*100,2),'天赋预期收益':t?round(t.reward):null,'反推不买冠军率(%)':b?round(b.p1*100,2):null,'反推不买前三率(%)':b?.top3==null?null:round(b.top3*100,2),'反推不买平均排名':b?.avg==null?null:round(b.avg,3),'未覆盖使用率(%)':b?.residual==null?null:round(b.residual,2),'不买预期收益':b?round(b.reward):null,'天赋收益增量':round(x.delta),'建议最高出价':p.conservative?x.robust_bid:x.bid,'理论最高出价':round(x.theoretical_bid,2),'理论价区间下限':round(x.theoretical_low,2),'理论价区间上限':round(x.theoretical_high,2),'稳健建议价':x.robust_bid,'样本数':item['样本数']??null,'样本层级':'未知','概率来源':event==='winner_take_all'?'观测夺冠率':'登顶率、前三率与平均名次约束的最大熵推算','前三率来源':item['前三比例(%)']!=null?'观测值':'模型推算','历史冠军率95%近似区间':null,'历史前三率95%近似区间':null,'特殊事件':event==='winner_take_all'?'夺冠独享':'普通分配','基准来源':b?.source||'无有效基准','P2:P3经验比例':t?.p3?t.p2/t.p3:null,'估值警告':x.warnings.join(' ')};});
  rows.sort((a,b)=>(a['建议最高出价']===null)-(b['建议最高出价']===null)||(b['建议最高出价']||0)-(a['建议最高出价']||0)||(b['天赋收益增量']??-1e30)-(a['天赋收益增量']??-1e30));let overview=null;try{overview=estimate(pack,pool,event)}catch{}
  return {pack:{...pack,top3Rate:overview?.top3==null?null:round(overview.top3*100,2)},round:rnd,pool,safety,rows,meta:data.meta||{},budget,event,auction_mode:mode,manual_rank:manual,baseline_source:baseResult[0]?.source||'无有效基准',baseline_approximate:!!baseResult[0]?.approximate,algorithm:'maxent-v1'};
 }
-globalThis.MaxentEngine={distribution,bounds,estimate,strictBaseline,regularizedDistribution,baseline,evaluate,calculate};engine.calculate=calculate;
+globalThis.MaxentEngine={distribution,observedDistribution,bounds,estimate,strictBaseline,regularizedDistribution,baseline,evaluate,calculate};engine.calculate=calculate;
 })();

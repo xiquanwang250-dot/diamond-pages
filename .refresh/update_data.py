@@ -285,7 +285,7 @@ def render_reports(stage,ranking,details,mapping):
     (stage/'data/datawxq_master.html').write_text(listing.export_html(ranking,details),encoding='utf-8')
     (stage/'data/pack_lineup_matches.html').write_text(match_pack_lineups.report(mapping),encoding='utf-8')
 
-def refresh(site):
+def refresh_legacy(site):
     global _CLIENT
     if _CLIENT is not None:
         _CLIENT.http.close()
@@ -326,6 +326,15 @@ def refresh(site):
         print(json.dumps(result,ensure_ascii=False),flush=True)
         return result
 
+def refresh(site, version=None):
+    import sys
+    from observed_auctions import refresh as observed_refresh
+    return observed_refresh(site, sys.modules[__name__], version)
+
+
 if __name__=='__main__':
-    parser=argparse.ArgumentParser();parser.add_argument('--site-root',type=Path,default=Path(__file__).resolve().parents[1]);args=parser.parse_args()
-    refresh(args.site_root)
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--site-root',type=Path,default=Path(__file__).resolve().parents[1])
+    parser.add_argument('--version', help='Explicit officially confirmed version, otherwise read the live site')
+    args=parser.parse_args()
+    refresh(args.site_root, args.version)

@@ -1,0 +1,29 @@
+/* Keep the event auction separate from the normal second auction. */
+(() => {
+  const round = document.getElementById('round');
+  const field = document.createElement('div');
+  field.innerHTML = '<label for="auctionStage">第二轮拍卖阶段</label><select id="auctionStage"><option value="normal">正常拍卖</option><option value="showtime">大显身手 · 额外拍卖</option></select>';
+  round.parentElement.after(field);
+  const notice = document.createElement('p');
+  notice.className = 'note';
+  document.querySelector('.stats').after(notice);
+  window.refreshObservedNotice = async () => {
+    try {
+      const response = await fetch('/api/data');
+      const data = await response.json();
+      notice.textContent = data.meta?.constraints === 3
+        ? '七天实际拍卖统计；登顶率和前三率为观测值，亚军、季军按三项约束估计。'
+        : '当前仍为旧快照，新方案将在七天拍卖数据完整更新后生效。';
+    } catch { notice.textContent = '暂时无法确认数据快照版本。'; }
+  };
+  const stage = field.querySelector('select');
+  function sync() {
+    field.hidden = Number(round.value) !== 2;
+    if (field.hidden) stage.value = 'normal';
+  }
+  stage.addEventListener('change', calculate);
+  round.addEventListener('change', sync);
+  new MutationObserver(sync).observe(round, {childList:true});
+  sync();
+  window.refreshObservedNotice();
+})();

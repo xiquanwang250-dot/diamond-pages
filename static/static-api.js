@@ -23,7 +23,7 @@ window.fetch=async(input,init={})=>{
    const merged=DiamondEngine.validateRecords([...byId.values()]);try{localStorage.setItem(recordKey,JSON.stringify(merged))}catch{throw Error('浏览器存储空间不足或未授权存储；本次未导入，请减少记录数量。')}
    return response({ok:true,added:merged.length-existing.length,total:merged.length});
   }
-  if(api.startsWith('/api/pack-lineups/')){const saved=await read('data/pack_lineup_matches.json'),key=decodeURIComponent(api.slice('/api/pack-lineups/'.length)),p=saved.packs.find(p=>p.packKey===key);if(!p)return response({error:'该卡包尚无匹配数据。'},404);return response({packName:p.packName,status:p.status,candidates:p.candidates.slice(0,p.status==='高匹配候选'?1:2),note:saved.meta.note});}
+  if(api.startsWith('/api/pack-lineups/')){const saved=await read('data/pack_lineup_matches.json'),key=decodeURIComponent(api.slice('/api/pack-lineups/'.length)),p=saved.packs.find(p=>p.packKey===key);if(!p)return response({error:'该卡包尚无匹配数据。'},404);return response({packName:p.packName,status:p.status,observed:p.candidates[0]?.count!=null,candidates:p.candidates.slice(0,p.candidates[0]?.count!=null?(p.candidates[2]?.score>=20?p.candidates.length:2):(p.status==='高匹配候选'?1:2)),note:saved.meta.note});}
   if(/^\/api\/lineups\/\d+$/.test(api))return response(await read('data/lineups/'+api.split('/').pop()+'.json'));
   return response({error:'静态版不直接抓取上游网站，请由维护者更新数据快照后发布。'},403);
  }catch(e){return response({error:e.message},400)}
