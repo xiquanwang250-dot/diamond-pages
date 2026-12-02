@@ -10,6 +10,10 @@ on:
         required: true
         type: boolean
         default: true
+      baseline_only:
+        description: '仅用已有缓存恢复第二轮普通拍卖未购买基准，不请求上游'
+        type: boolean
+        default: false
 
 concurrency:
   group: diamond-pages-publish
@@ -27,35 +31,38 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: 保存更新前的数据备份
-        if: github.event_name == 'workflow_dispatch' && inputs.refresh
+        if: github.event_name == 'workflow_dispatch' && (inputs.refresh || inputs.baseline_only)
         uses: actions/upload-artifact@v4
         with:
           name: data-before-update-${{ github.run_id }}
           path: data/
           retention-days: 7
       - uses: actions/setup-python@v5
-        if: github.event_name == 'workflow_dispatch' && inputs.refresh
+        if: github.event_name == 'workflow_dispatch' && (inputs.refresh || inputs.baseline_only)
         with:
           python-version: '3.11'
       - uses: actions/cache/restore@v4
-        if: github.event_name == 'workflow_dispatch' && inputs.refresh
+        if: github.event_name == 'workflow_dispatch' && (inputs.refresh || inputs.baseline_only)
         with:
           path: .refresh-state
           key: observed-pack-queries-${{ github.run_id }}
           restore-keys: observed-pack-queries-
       - name: 安装更新依赖
-        if: github.event_name == 'workflow_dispatch' && inputs.refresh
+        if: github.event_name == 'workflow_dispatch' && (inputs.refresh || inputs.baseline_only)
         run: python -m pip install 'requests>=2.31,<3'
       - name: 抓取大师场最近7天卡包拍卖数据
-        if: github.event_name == 'workflow_dispatch' && inputs.refresh
+        if: github.event_name == 'workflow_dispatch' && inputs.refresh && !inputs.baseline_only
         run: python .refresh/update_data.py --site-root .
+      - name: 从缓存恢复第二轮普通拍卖基准
+        if: github.event_name == 'workflow_dispatch' && inputs.baseline_only
+        run: python .refresh/restore_second_baselines.py
       - uses: actions/cache/save@v4
-        if: always() && github.event_name == 'workflow_dispatch' && inputs.refresh
+        if: always() && github.event_name == 'workflow_dispatch' && (inputs.refresh || inputs.baseline_only)
         with:
           path: .refresh-state
           key: observed-pack-queries-${{ github.run_id }}
       - name: 保存完整新快照
-        if: github.event_name == 'workflow_dispatch' && inputs.refresh
+        if: github.event_name == 'workflow_dispatch' && (inputs.refresh || inputs.baseline_only)
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

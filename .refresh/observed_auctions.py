@@ -123,15 +123,13 @@ def collect(site_data, stamp, client, version, catalog, selected=None, cache_roo
                     card_id = str(card.get('cardId') or '')
                     stage = 'showtime' if ordinal == 2 and card_id in SHOWTIME else 'normal'
                     if not card_id:
-                        if not special:
-                            none_groups[(ordinal, stage)].append(card)
+                        none_groups[(ordinal, 'normal')].append(card)
                         continue
                     if ordinal == 2 and not card_id.startswith('810') and card_id not in SHOWTIME:
                         raise ValueError('第二轮出现未分类事件拍品：'+card_id)
                     groups[(ordinal, stage, card_id, card['cardName'])].append(card)
-        # Round-level empty purchases have no event identity. Never mix these baselines.
-        if ambiguous:
-            none_groups.pop((2, 'normal'), None)
+        # Combined empty-purchase records approximate the normal second auction.
+        # Showtime still has no separately identifiable baseline.
         for (ordinal, stage, card_id, card_name), rows in groups.items():
             value = weighted(rows)
             items.append({'阵容': name, '阵容标识': key, '回合': ordinal, '名称': card_name,
