@@ -18,7 +18,7 @@ async function applyLatest(info){
 async function poll(){
  if(busy||!active)return;busy=true;
  try{
-  if(Date.now()-active.since>25*60*1000){status.textContent='已停止等待；可在“查看更新任务”确认结果后刷新网页。';stop();return;}
+  if(Date.now()-active.since>50*60*1000){status.textContent='已停止等待；可在“查看更新任务”确认结果后刷新网页。';stop();return;}
   const r=await fetch(api,{cache:'no-store',headers:{Accept:'application/vnd.github+json'}});
   if(!r.ok){status.textContent='暂时无法查询进度，更新任务仍可在GitHub查看。';return;}
   const runs=(await r.json()).workflow_runs||[];

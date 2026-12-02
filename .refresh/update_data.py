@@ -1,37 +1,122 @@
 """公开静态站点数据更新。核心快照完整后替换，可选详情失败明确标注；不改算法或卡包关联。"""
 from pathlib import Path
 from datetime import datetime,timezone,timedelta
-from concurrent.futures import ThreadPoolExecutor
 from urllib.parse import urljoin,quote,urlparse
 from html import escape
 import argparse,copy,hashlib,json,math,os,re,secrets,shutil,tempfile,time
 import requests
-from requests.adapters import HTTPAdapter
-from urllib3.util.retry import Retry
 
 WXQ='https://wxq666.top';DATAWXQ='https://www.datawxq.com';API='https://api.datatft.com'
 class NoSamples(ValueError):pass
+
+class UpdateStopped(RuntimeError):
+    """Stop the entire refresh when access is restricted or failures repeat."""
+
+
+class UpdateClient:
+    def __init__(self):
+        self.http = requests.Session()
+        if os.environ.get('DIAMOND_DIRECT') == '1':
+            self.http.trust_env = False
+        self.http.headers['User-Agent'] = 'DiamondSnapshotUpdater/1.0'
+        identity = os.environ.get('GITHUB_REPOSITORY') or str(Path(__file__).resolve().parent)
+        self.device_id = 'did' + hashlib.sha256(identity.encode()).hexdigest()[:23]
+        self.last_request = None
+        self.failures = {}
+        self.cache = {}
+        self.stopped = False
+
+    def success(self, url):
+        self.failures[urlparse(url).hostname] = 0
+
+    def failure(self, url, message, restricted=False):
+        host = urlparse(url).hostname
+        self.failures[host] = self.failures.get(host, 0) + 1
+        if restricted or self.failures[host] >= 2:
+            self.stopped = True
+            raise UpdateStopped('更新已停止：' + message + '。保留原快照，请确认来源网站允许访问后再更新。')
+
+    def request(self, method, url, **kwargs):
+        signed = kwargs.pop('signed', False)
+        if self.stopped:
+            raise UpdateStopped('本次更新已停止，不再发送请求。')
+        key = (method, url, json.dumps(kwargs.get('json'), sort_keys=True, ensure_ascii=True))
+        if key in self.cache:
+            return self.cache[key]
+        # One shared client serializes requests. Statistics wait 5s, images wait 1s.
+        interval = 5 if '/api/' in url or urlparse(url).hostname == urlparse(API).hostname else 1
+        if self.last_request is not None:
+            time.sleep(max(0, interval - (time.monotonic() - self.last_request)))
+        self.last_request = time.monotonic()
+        if signed:
+            stamp = str(int(time.time() * 1000))
+            nonce = secrets.token_hex(8)
+            signature = hashlib.md5((stamp + nonce + self.device_id + 'koTefnFEdaYDuLFmXyzt').encode()).hexdigest()
+            kwargs['headers'] = {**kwargs.get('headers', {}), 't': stamp, 'nonce': nonce,
+                                 'did': self.device_id, 'signature': signature}
+        try:
+            response = self.http.request(method, url, **kwargs)
+        except requests.RequestException as error:
+            self.failure(url, type(error).__name__)
+            raise
+        if response.status_code in (401, 403, 429):
+            wait = response.headers.get('Retry-After')
+            message = f'来源返回 HTTP {response.status_code}' + (f'，Retry-After={wait}' if wait else '')
+            self.failure(url, message, restricted=True)
+        if response.status_code >= 500:
+            self.failure(url, f'来源返回 HTTP {response.status_code}')
+        response.raise_for_status()
+        # Never cache business errors returned with HTTP 200.
+        if 'json' in response.headers.get('Content-Type', '').lower():
+            try:
+                value = response.json()
+            except ValueError:
+                self.failure(url, '来源返回无效 JSON')
+                raise
+            code = value.get('code') if isinstance(value, dict) else None
+            if code is not None and str(code) not in ('0', '1', '200'):
+                return response
+        self.cache[key] = response
+        self.success(url)
+        return response
+
+    def get(self, url, **kwargs):
+        return self.request('GET', url, **kwargs)
+
+    def post(self, url, **kwargs):
+        return self.request('POST', url, **kwargs)
+
+
+_CLIENT = None
 
 def read(path):return json.loads(path.read_text(encoding='utf-8'))
 def write(path,obj):
     path.parent.mkdir(parents=True,exist_ok=True)
     path.write_text(json.dumps(obj,ensure_ascii=False,indent=2,allow_nan=False),encoding='utf-8')
 def session():
-    s=requests.Session()
-    # 本地可显式选择直连；云端使用runner正常网络，不访问任何本地账号凭据。
-    if os.environ.get('DIAMOND_DIRECT')=='1':s.trust_env=False
-    s.mount('https://',HTTPAdapter(max_retries=Retry(total=2,backoff_factor=1,status_forcelist=[429,500,502,503,504],allowed_methods=['GET','POST'])))
-    return s
+    global _CLIENT
+    if _CLIENT is None:
+        _CLIENT = UpdateClient()
+    return _CLIENT
 def get_json(url):
     r=session().get(url,timeout=35,headers={'User-Agent':'Mozilla/5.0','Referer':WXQ+'/'})
-    r.raise_for_status();return r.json()
+    r.raise_for_status()
+    value = r.json()
+    if isinstance(value, dict) and value.get('code') is not None and str(value['code']) not in ('0', '1', '200'):
+        message = str(value.get('message') or value.get('msg') or value['code'])
+        session().failure(url, message, restricted=str(value['code']) in ('42000', '429', '401', '403'))
+        raise ValueError('卡包接口失败：' + message)
+    return value
 def query(payload,endpoint):
-    stamp=str(int(time.time()*1000));nonce=secrets.token_hex(8);device='did'+secrets.token_hex(12)[:23]
-    signature=hashlib.md5((stamp+nonce+device+'koTefnFEdaYDuLFmXyzt').encode()).hexdigest()
-    r=session().post(API+endpoint,json=payload,timeout=45,headers={'t':stamp,'nonce':nonce,'did':device,'signature':signature,'Accept-Language':'CN','Browser-Language':'ZH-CN','App-Platform':'wzwxq','Origin':DATAWXQ,'Referer':DATAWXQ+'/'})
+    client=session()
+    r=client.post(API+endpoint,json=payload,timeout=45,signed=True,headers={'Accept-Language':'CN','Browser-Language':'ZH-CN','App-Platform':'wzwxq','Origin':DATAWXQ,'Referer':DATAWXQ+'/'})
     r.raise_for_status();result=r.json();message=str(result.get('message') or result.get('msg') or '')
     if result.get('code') is not None and int(result['code']) not in (0,1,200):
-        if '样本过少' in message or '样本不足' in message:raise NoSamples(message)
+        if '样本过少' in message or '样本不足' in message:
+            client.success(API+endpoint)
+            raise NoSamples(message)
+        client.failure(API+endpoint, '阵容接口错误 '+str(result['code'])+'：'+message,
+                       restricted=int(result['code']) in (42000, 429, 401, 403, 510, 46000))
         raise ValueError('阵容接口失败：'+message)
     return result.get('data',result)
 def number(obj,key,low,high):
@@ -52,6 +137,12 @@ def latest_version():
         r=s.get(DATAWXQ+'/assets/'+desktop.group(1),timeout=35);r.raise_for_status()
     # The display label may use a different version scheme from the API value.
     choices = re.search(r'\[\s*\{\s*value\s*:\s*"(v\d{6}[a-z]*)"\s*,\s*label\s*:\s*"[^"]+"', r.text)
+    if not choices:
+        # The current site moved shared version options into its SEO module.
+        shared = re.search(r'(?:\./|assets/)(seo-[A-Za-z0-9_-]+\.js)', r.text)
+        if shared:
+            r = s.get(DATAWXQ + '/assets/' + shared.group(1), timeout=35)
+            choices = re.search(r'\[\s*\{\s*value\s*:\s*"(v\d{6}[a-z]*)"\s*,\s*label\s*:\s*"[^"]+"', r.text)
     if not choices:raise ValueError('无法读取上游当前版本，不使用旧版本冒充更新。')
     return choices.group(1)
 
@@ -65,7 +156,7 @@ def fetch_packs(stamp):
         if d.get('pack',{}).get('key')!=pack['key']:raise ValueError('卡包详情错配。')
         if not isinstance(d.get('rounds'),list) or not isinstance(d.get('heroes'),list):raise ValueError('卡包详情缺少轮次或英雄。')
         return pack,d,raw.get('meta',{}),url
-    with ThreadPoolExecutor(max_workers=3) as pool:details=list(pool.map(fetch,packs))
+    details = [fetch(pack) for pack in packs]
     items=[];heroes=[];rounds=set();sources={};empty_packs=[]
     for pack,d,meta,url in details:
         number(pack,'top1Rate',0,100);number(pack,'averageRank',1,6)
@@ -157,7 +248,7 @@ def fetch_lineups(data,stamp):
             status='current' if row['lineupKey']==key else 'source_redirect';message='' if status=='current' else '沿用原对应关系；官网对该查询返回调整后的主阵容，统计按当前英雄组成展示。'
         row['lookupKey']=key;row['_snapshot']=dict(status=status,message=message,query=payload,fetchedAt=stamp)
         return row
-    with ThreadPoolExecutor(max_workers=3) as pool:details=list(pool.map(fetch,keys))
+    details = [fetch(key) for key in keys]
     fresh=sum(r['_snapshot']['status'] in ('current','source_redirect') for r in details)
     if not fresh:raise ValueError('未获得任何有效阵容详情，保留原数据。')
     assert graph(old_mapping)==original
@@ -175,10 +266,12 @@ def image_cache(data,sources):
                 if len(blob)>5_000_000 or not blob.startswith((b'\x89PNG',b'\xff\xd8',b'RIFF',b'GIF8')):raise ValueError('图标响应无效')
                 path.write_bytes(blob)
             return key,name
+        except UpdateStopped:
+            raise
         except Exception:failed.append(key);return key,None
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        for key,name in pool.map(fetch,sources.items()):
-            if name:manifest[key]=name
+    for pair in sources.items():
+        key, name = fetch(pair)
+        if name:manifest[key]=name
     write(folder/'manifest.json',manifest)
     return len(failed)
 
@@ -193,6 +286,10 @@ def render_reports(stage,ranking,details,mapping):
     (stage/'data/pack_lineup_matches.html').write_text(match_pack_lineups.report(mapping),encoding='utf-8')
 
 def refresh(site):
+    global _CLIENT
+    if _CLIENT is not None:
+        _CLIENT.http.close()
+    _CLIENT = None
     site=site.resolve();original=site/'data'
     if not (original/'data.json').exists():raise ValueError('未找到网站数据目录。')
     stamp=datetime.now(timezone.utc).isoformat();print('开始更新：大师场，最近3天',flush=True)
