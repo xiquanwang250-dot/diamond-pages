@@ -16,7 +16,7 @@
         : '当前仍为旧快照，新方案将在七天拍卖数据完整更新后生效。';
       if (data.meta?.constraints === 3) {
         const note = document.querySelector('.results>.note');
-        if (note) note.textContent = '使用实际登顶率、前三率、平均名次和样本数。未购买记录按场次加权；第二轮普通拍卖使用合并的未购买记录近似计算，可能含少量大显身手对局；额外拍卖缺少独立未购买记录时停止出价。只能筛除疑似退出的整组统计，无法识别其中每一场的退出原因。历史分组差异不代表购买后的因果提升。';
+        if (note) note.textContent = '使用实际登顶率、前三率、平均名次和样本数。未购买记录按场次加权；第二轮普通拍卖使用合并的未购买记录近似计算，可能含少量大显身手对局；大显身手额外拍卖按预期收益排序，采用本阶段最低收益拍品近似不买基线，计算收益增量和出价。只能筛除疑似退出的整组统计，无法识别其中每一场的退出原因。历史分组差异不代表购买后的因果提升。';
         document.getElementById('days').value = '7';
         document.getElementById('days').disabled = true;
       }
