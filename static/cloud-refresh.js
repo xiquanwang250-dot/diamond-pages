@@ -40,5 +40,5 @@ button.onclick=()=>{
  timer=setInterval(poll,20000);poll();
 };
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&active)poll();});
-snapshot().then(info=>{if(info&&!active)status.textContent='上次更新：'+new Date(info.updatedAt).toLocaleString('zh-CN')+' · 大师场近7天';}).catch(()=>{});
+snapshot().then(info=>{if(info&&!active)status.textContent='上次更新：'+new Date(info.updatedAt).toLocaleString('zh-CN')+' · '+(info.season||info.version)+' · 大师场近7天';}).catch(()=>{});
 })();

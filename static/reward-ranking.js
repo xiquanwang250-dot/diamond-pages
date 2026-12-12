@@ -37,7 +37,7 @@
       return;
     }
     const query = search.value.trim().toLowerCase();
-    const rows = data.packs.map(pack => {
+    const rows = data.packs.filter(p=>p.key!==data.meta?.referenceKey).map(pack => {
       const members = heroes.packs.find(row => row.pack.key === pack.key)?.heroes || [];
       let estimate = null;
       try { estimate = MaxentEngine.estimate(pack, pool, event); } catch {}

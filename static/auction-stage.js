@@ -12,7 +12,7 @@
       const response = await fetch('/api/data');
       const data = await response.json();
       notice.textContent = data.meta?.constraints === 3
-        ? '七天实际拍卖统计；登顶率和前三率为观测值，亚军、季军按三项约束估计。'
+        ? ` ${data.meta.season||''} · ${data.meta.version} · 大师场近 7 天 · ${data.meta.collectedPacks??data.packs.length} 个卡包。场次为实际购买次数。全场参考单独统计，不参与卡包排行。`
         : '当前仍为旧快照，新方案将在七天拍卖数据完整更新后生效。';
       if (data.meta?.constraints === 3) {
         const note = document.querySelector('.results>.note');
