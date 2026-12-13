@@ -31,7 +31,7 @@ def exclusion(detail):
 
 def collect(site_data, stamp, client, version, catalog, selected=None, cache_root=None):
     """Fetch serially. Completed pack queries can resume within six hours."""
-    base = dict(version=version, gameType='4', subModeName='大师场', time=7, operator='AND',
+    base = dict(version=version, gameType='4', subModeName='', time=365, operator='AND',
                 advancedMode=False, filters=[], exclusions=[], page=1, pageSize=12,
                 minimumCount=1, sortBy='appearanceRate', groupingMode='rosterSimilarity')
     cache = cache_root or site_data.parent / '.refresh-state' / 'packs'
@@ -55,7 +55,7 @@ def collect(site_data, stamp, client, version, catalog, selected=None, cache_roo
         name = identity['name']
         key = old_names.get(name, {}).get('key', 'datawxq-pack-'+pack_id)
         print(f'卡包 {position}/{len(summaries)}：{name}', flush=True)
-        cache_path = cache / f'{version}-{pack_id}-7.json'
+        cache_path = cache / f'{version}-{pack_id}-all-365.json'
         saved = client.read(cache_path) if cache_path.exists() else None
         cached = saved and time.time()-saved.get('createdAt', 0) < 6*3600
         if cached:
@@ -171,7 +171,7 @@ def collect(site_data, stamp, client, version, catalog, selected=None, cache_roo
                            cachedAt=saved.get('createdAt') if saved else None))
     if not items:
         raise ValueError('未得到有效拍卖统计。')
-    meta = dict(days=7, venue='master', version=version, fetchedAt=stamp, updatedAt=stamp,
+    meta = dict(days=365, venue='all', version=version, fetchedAt=stamp, updatedAt=stamp,
                 source=client.DATAWXQ, algorithm='maxent-v1', constraints=3, baselinePolicy='observed',
                 top3Observed=True, sampleCountsObserved=True, auctionRounds=list(range(1, 9)),
                 note='卡包筛选阵容后按实际拍品场次加权；前三率为观测值，亚军和季军为三约束最大熵估计。')
@@ -201,9 +201,9 @@ def refresh(site, client, version=None, selected=None):
         reports.HTML_DIR = stage/'data/datawxq_details'
         reports.write_reports(details)
         links = ''.join('<li>'+client.escape(p['packName'])+'：'+str(len(p['candidates']))+'个实际对局候选</li>' for p in mapping['packs'])
-        (stage/'data/pack_lineup_matches.html').write_text('<!doctype html><meta charset="utf-8"><h1>七天卡包实际对局对应</h1><ul>'+links+'</ul>', encoding='utf-8')
-        result = dict(updatedAt=stamp, runId=client.os.environ.get('GITHUB_RUN_ID'), days=7,
-                      venue='master', version=version, packs=len(data['packs']), offers=len(data['talents']),
+        (stage/'data/pack_lineup_matches.html').write_text('<!doctype html><meta charset="utf-8"><h1>全部分场卡包实际对局对应</h1><ul>'+links+'</ul>', encoding='utf-8')
+        result = dict(updatedAt=stamp, runId=client.os.environ.get('GITHUB_RUN_ID'), days=365,
+                      venue='all', version=version, packs=len(data['packs']), offers=len(data['talents']),
                       lineups=len(details['details']), detailSlots=len(details['details']),
                       detailFailures=0, iconFailures=0, relationshipStrategy='observed-pack-queries')
         client.write(stage/'data/update.json', result)

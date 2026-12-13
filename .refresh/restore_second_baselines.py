@@ -7,6 +7,8 @@ from observed_auctions import exclusion, weighted
 def restore(site):
     path = site / 'data/data.json'
     data = json.loads(path.read_text(encoding='utf-8'))
+    if data.get('meta', {}).get('venue') != 'master' or data['meta'].get('days') != 7:
+        raise ValueError('当前快照不是大师场七天数据，拒绝使用旧缓存恢复基准。')
     replacements = []
     for pack in data['packs']:
         cache = site / '.refresh-state/packs' / f"{data['meta']['version']}-{pack['sourcePackId']}-7.json"
