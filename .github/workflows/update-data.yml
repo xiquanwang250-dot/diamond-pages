@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       refresh:
-        description: '抓取全部分场 S2 拍卖数据（请求近365天，低频串行）'
+        description: '抓取全部分场 S2 拍卖数据（最近7天，阵容至少10场，低频串行）'
         required: true
         type: boolean
         default: true

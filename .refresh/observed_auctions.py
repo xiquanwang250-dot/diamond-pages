@@ -31,9 +31,9 @@ def exclusion(detail):
 
 def collect(site_data, stamp, client, version, catalog, selected=None, cache_root=None):
     """Fetch serially. Completed pack queries can resume within six hours."""
-    base = dict(version=version, gameType='4', subModeName='', time=365, operator='AND',
+    base = dict(version=version, gameType='4', subModeName='', time=7, operator='AND',
                 advancedMode=False, filters=[], exclusions=[], page=1, pageSize=12,
-                minimumCount=1, sortBy='appearanceRate', groupingMode='rosterSimilarity')
+                minimumCount=10, sortBy='appearanceRate', groupingMode='rosterSimilarity')
     cache = cache_root or site_data.parent / '.refresh-state' / 'packs'
     cache.mkdir(parents=True, exist_ok=True)
     old = client.read(site_data/'data.json')
@@ -55,7 +55,7 @@ def collect(site_data, stamp, client, version, catalog, selected=None, cache_roo
         name = identity['name']
         key = old_names.get(name, {}).get('key', 'datawxq-pack-'+pack_id)
         print(f'卡包 {position}/{len(summaries)}：{name}', flush=True)
-        cache_path = cache / f'{version}-{pack_id}-all-365.json'
+        cache_path = cache / f'{version}-{pack_id}-all-7-min10.json'
         saved = client.read(cache_path) if cache_path.exists() else None
         cached = saved and time.time()-saved.get('createdAt', 0) < 6*3600
         if cached:
@@ -71,7 +71,7 @@ def collect(site_data, stamp, client, version, catalog, selected=None, cache_roo
                 raise ValueError('卡包阵容分页缺失或重复：'+name)
             if sum(r['count'] for r in search_rows) > searches.get('sampleCount', 0)*1.01+1:
                 raise ValueError('阵容场次超过卡包样本，疑似重叠，停止加权：'+name)
-            searches['lineups'] = search_rows
+            searches['lineups'] = [row for row in search_rows if row.get('count', 0) >= 10]
             fetched = []
         if not cached or not saved.get('complete', True):
             done = {d.get('requestedLineupKey', d['lineupKey']) for d in fetched}
@@ -92,6 +92,8 @@ def collect(site_data, stamp, client, version, catalog, selected=None, cache_roo
             client.write(cache_path, dict(createdAt=time.time(), search=searches, details=fetched, skipped=skipped, complete=True))
         seen, kept, removed = set(), [], []
         for detail in fetched:
+            if detail.get('count', 0) < 10:
+                continue
             resolved = detail['lineupKey']
             if resolved in seen:
                 removed.append(dict(key=resolved, reason='相同返回阵容去重'))
@@ -171,7 +173,7 @@ def collect(site_data, stamp, client, version, catalog, selected=None, cache_roo
                            cachedAt=saved.get('createdAt') if saved else None))
     if not items:
         raise ValueError('未得到有效拍卖统计。')
-    meta = dict(days=365, venue='all', version=version, fetchedAt=stamp, updatedAt=stamp,
+    meta = dict(days=7, venue='all', lineupMinimumCount=10, version=version, fetchedAt=stamp, updatedAt=stamp,
                 source=client.DATAWXQ, algorithm='maxent-v1', constraints=3, baselinePolicy='observed',
                 top3Observed=True, sampleCountsObserved=True, auctionRounds=list(range(1, 9)),
                 note='卡包筛选阵容后按实际拍品场次加权；前三率为观测值，亚军和季军为三约束最大熵估计。')
@@ -202,7 +204,7 @@ def refresh(site, client, version=None, selected=None):
         reports.write_reports(details)
         links = ''.join('<li>'+client.escape(p['packName'])+'：'+str(len(p['candidates']))+'个实际对局候选</li>' for p in mapping['packs'])
         (stage/'data/pack_lineup_matches.html').write_text('<!doctype html><meta charset="utf-8"><h1>全部分场卡包实际对局对应</h1><ul>'+links+'</ul>', encoding='utf-8')
-        result = dict(updatedAt=stamp, runId=client.os.environ.get('GITHUB_RUN_ID'), days=365,
+        result = dict(updatedAt=stamp, runId=client.os.environ.get('GITHUB_RUN_ID'), days=7,
                       venue='all', version=version, packs=len(data['packs']), offers=len(data['talents']),
                       lineups=len(details['details']), detailSlots=len(details['details']),
                       detailFailures=0, iconFailures=0, relationshipStrategy='observed-pack-queries')
