@@ -55,7 +55,7 @@ def collect(site_data, stamp, client, version, catalog, selected=None, cache_roo
         name = identity['name']
         key = old_names.get(name, {}).get('key', 'datawxq-pack-'+pack_id)
         print(f'卡包 {position}/{len(summaries)}：{name}', flush=True)
-        cache_path = cache / f'{version}-{pack_id}-all-7-min10.json'
+        cache_path = cache / f'{version}-{pack_id}-all-7-min10-details-v2.json'
         saved = client.read(cache_path) if cache_path.exists() else None
         cached = saved and time.time()-saved.get('createdAt', 0) < 6*3600
         if cached:
@@ -80,8 +80,8 @@ def collect(site_data, stamp, client, version, catalog, selected=None, cache_roo
                 if row['lineupKey'] in done or row['lineupKey'] in skipped:
                     continue
                 try:
-                    detail = client.query({**base, 'initialPackId': pack_id, 'lineupKey': row['lineupKey'],
-                                           'detailSections': ['ordinary', 'auctions', 'equipment']}, '/wzwxq/lineups/detail')
+                    detail = client.query({**base, 'initialPackId': pack_id, 'lineupKey': row['lineupKey']},
+                                          '/wzwxq/lineups/detail')
                 except client.NoSamples:
                     skipped.append(row['lineupKey'])
                     client.write(cache_path, dict(createdAt=time.time(), search=searches, details=fetched, skipped=skipped, complete=False))
@@ -149,20 +149,31 @@ def collect(site_data, stamp, client, version, catalog, selected=None, cache_roo
                     icon=old_names.get(name, {}).get('icon'), category=identity.get('category', '卡包'))
         packs.append(pack)
         candidates = []
-        for detail in sorted(kept, key=lambda d: d.get('count', 0), reverse=True):
+        by_requested = {d.get('requestedLineupKey', d['lineupKey']): d for d in fetched}
+        top_rows = sorted(searches['lineups'], key=lambda r: (-r['count'], r['lineupKey']))[:2]
+        for source_row in top_rows:
+            detail = by_requested.get(source_row['lineupKey'])
+            if detail is None:
+                raise ValueError('前两个阵容缺少详情：'+name)
+            if any(not isinstance(detail.get(k), list) for k in ('heroes', 'variants', 'heroEquipment', 'recommendedUnits')):
+                raise ValueError('前两个阵容详情字段不完整：'+name)
+            expected = {hero.get('name') for hero in source_row.get('heroes', []) if hero.get('name')}
+            actual = {hero.get('name') for hero in detail['heroes'] if hero.get('name')}
+            if expected and len(expected & actual) / len(expected) < .75:
+                raise ValueError('搜索阵容与详情英雄差异过大：'+name)
             public_fields = ('lineupKey', 'heroes', 'count', 'appearanceRate', 'avgPlacement',
                              'firstRate', 'top3Rate', 'variants', 'heroEquipment', 'recommendedUnits')
             row = {field: copy.deepcopy(detail[field]) for field in public_fields if field in detail}
-            row['lookupKey'] = row['lineupKey']
+            row['lookupKey'] = source_row['lineupKey']
             row['_snapshot'] = dict(status='current', query={**base, 'initialPackId': pack_id}, fetchedAt=stamp)
             for field in ('variants', 'heroEquipment', 'recommendedUnits'):
                 row.setdefault(field, [])
             details.append(row)
-            candidates.append(dict(lineupIndex=len(details), lineupKey=row['lineupKey'],
-                                   lineupName='、'.join(h['name'] for h in row['heroes']),
-                                   matchedHeroes=[h['name'] for h in row['heroes']],
-                                   score=100*row['count']/max(1, searches.get('sampleCount', 0)),
-                                   retained=True, matchType='卡包实际对局', count=row['count']))
+            candidates.append(dict(lineupIndex=len(details), lineupKey=source_row['lineupKey'],
+                                   lineupName='、'.join(h['name'] for h in source_row['heroes']),
+                                   matchedHeroes=[h['name'] for h in source_row['heroes']],
+                                   score=100*source_row['count']/max(1, searches.get('sampleCount', 0)),
+                                   retained=True, matchType='卡包实际对局', count=source_row['count']))
         if candidates:
             gap = candidates[0]['score']-(candidates[1]['score'] if len(candidates)>1 else 0)
             strong = candidates[0]['count'] >= 50 and candidates[0]['score'] >= 60 and gap >= 20
@@ -178,7 +189,7 @@ def collect(site_data, stamp, client, version, catalog, selected=None, cache_roo
                 top3Observed=True, sampleCountsObserved=True, auctionRounds=list(range(1, 9)),
                 note='卡包筛选阵容后按实际拍品场次加权；前三率为观测值，亚军和季军为三约束最大熵估计。')
     data = dict(packs=packs, talents=items, baselines=baselines, meta=meta)
-    mapping = dict(packs=match_packs, meta=dict(note='卡包实际对局场次占筛选样本；聚类和统计窗口可能变化。'))
+    mapping = dict(packs=match_packs, meta=dict(note='按卡包搜索场次选择前两个阵容；搜索与详情时间不同，场次可能变化。'))
     return data, dict(details=details, meta=dict(query=base, downloadedAt=stamp, detailFailures=0)), mapping, audits
 
 
